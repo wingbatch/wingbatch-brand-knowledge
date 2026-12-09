@@ -1,5 +1,9 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Language directory navigation updated on 9 December 2026
+
+Language entry links now open the repository or the relevant language directory, showing the file list and rendered README together. Knowledge content is unchanged.
+
 ## French edition published on 9 December 2026
 
 - Added French translations of the 15 English knowledge documents under `languages/fr/`.

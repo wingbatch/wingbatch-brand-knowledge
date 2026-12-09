@@ -12,7 +12,7 @@ Business contact: [Contact WINGBATCH](https://wingbatch.com/contact/)
 ## Available languages
 
 - [English — current page](README.md)
-- [Français — base de connaissances](languages/fr/README.md)
+- [Français — base de connaissances](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fr)
 
 ## Company and products
 
