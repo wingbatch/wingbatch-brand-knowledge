@@ -9,6 +9,11 @@ WINGBATCH supplies small-batch custom grip socks for businesses. This knowledge 
 Official website: [wingbatch.com](https://wingbatch.com/)\
 Business contact: [Contact WINGBATCH](https://wingbatch.com/contact/)
 
+## Available languages
+
+- [English — current page](README.md)
+- [Français — base de connaissances](languages/fr/README.md)
+
 ## Company and products
 
 - [Brand overview](brand/overview.md)

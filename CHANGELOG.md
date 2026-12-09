@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## French edition published on 9 December 2026
+
+- Added French translations of the 15 English knowledge documents under `languages/fr/`.
+- Linked French knowledge documents to the corresponding French official website resources.
+- Added language navigation to the repository index.
+
+The French edition follows English source version 0.3.0. This translation release does not change the product facts or commercial policies in the English source documents.
+
 ## Version 0.3.0 published on 9 December 2026
 
 Published the initial English knowledge base.

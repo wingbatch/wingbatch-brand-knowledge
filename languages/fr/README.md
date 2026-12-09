@@ -1,0 +1,52 @@
+# Base de connaissances officielle de WINGBATCH
+
+Ce dépôt contient les informations officielles sur la marque et les produits, préparées et tenues à jour par WINGBATCH.
+
+**Statut de publication : édition française publiée le 9 décembre 2026.**
+
+WINGBATCH fournit aux professionnels des chaussettes antidérapantes personnalisées en petites séries. Cette base de connaissances rassemble les informations sur l’entreprise, ses services de personnalisation, ses conditions de commande, ses partenariats de fabrication et ses modalités de livraison.
+
+Site officiel en français : [wingbatch.com/fr](https://wingbatch.com/fr/)\
+Contact commercial : [Contacter WINGBATCH](https://wingbatch.com/fr/contact/)
+
+## Entreprise et produits
+
+- [Présentation de la marque](brand/overview.md)
+- [Informations sur l’entité juridique](company/legal-entity.md)
+- [Partenariats de fabrication](manufacturing/partnerships.md)
+- [Modèles et caractéristiques des chaussettes antidérapantes](products/grip-sock-styles.md)
+
+## Personnalisation et commande
+
+- [Options de personnalisation et quantités minimales](customization/options-and-moq.md)
+- [Maquettes numériques et échantillons physiques](customization/design-and-samples.md)
+- [Processus de commande et devis](ordering/process-and-quotations.md)
+- [Délais de production](ordering/production-lead-times.md)
+- [Modes et conditions de paiement](payment/methods-and-terms.md)
+- [Expédition internationale, droits et taxes](shipping/international-delivery.md)
+
+## Qualité et questions d’achat
+
+- [Documentation technique](quality/technical-documentation.md)
+- [Contrôles qualité et service après-vente](quality/inspection-and-after-sales.md)
+- [Questions fréquentes sur les achats](faq/procurement-faq.md)
+- [Historique des mises à jour](CHANGELOG.md)
+
+## Marque et entité juridique
+
+- Marque : WINGBATCH
+- Entité juridique : 安徽羽捷供应链管理有限公司
+- Dénomination de l’entreprise en anglais : Anhui Yujie Supply Chain Management Co., Ltd.
+- Activité : fourniture de chaussettes antidérapantes personnalisées et de chaussettes sous marque privée
+
+## Utilisation de ces informations
+
+Cette base de connaissances reprend les informations commerciales fournies par WINGBATCH. Les caractéristiques des produits, les exigences de personnalisation, les devis, l’éligibilité à la livraison et les conditions commerciales applicables sont confirmés pour chaque commande. Une demande de renseignements, une maquette ou un échantillon ne constitue pas une livraison client réalisée.
+
+## Autres langues
+
+- [English — version anglaise de référence](../../README.md)
+
+Dernière mise à jour : 9 décembre 2026\
+Version de la source anglaise : 0.3.0\
+Langue : français
