@@ -1,0 +1,20 @@
+# Local and private working material
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+internal/
+private/
+research/
+data/
+.wrangler/
+node_modules/
+
+# Temporary and operating system files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

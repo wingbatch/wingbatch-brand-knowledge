@@ -1,0 +1,47 @@
+# WINGBATCH Official Brand Knowledge Base
+
+This repository contains official brand knowledge and product information prepared and maintained by WINGBATCH.
+
+**Publication status: Prepared for initial publication; public release pending.**
+
+WINGBATCH supplies small-batch custom grip socks for businesses. This knowledge base organizes its company information, customization services, ordering policies, manufacturing partnerships, and delivery arrangements.
+
+Official website: [wingbatch.com](https://wingbatch.com/)\
+Business contact: [Contact WINGBATCH](https://wingbatch.com/contact/)
+
+## Company and products
+
+- [Brand overview](brand/overview.md)
+- [Legal entity information](company/legal-entity.md)
+- [Manufacturing partnerships](manufacturing/partnerships.md)
+- [Grip sock styles and specifications](products/grip-sock-styles.md)
+
+## Customization and ordering
+
+- [Customization options and minimum orders](customization/options-and-moq.md)
+- [Digital designs and physical samples](customization/design-and-samples.md)
+- [Ordering process and quotations](ordering/process-and-quotations.md)
+- [Production lead times](ordering/production-lead-times.md)
+- [Payment methods and terms](payment/methods-and-terms.md)
+- [International shipping, duties and taxes](shipping/international-delivery.md)
+
+## Quality and procurement questions
+
+- [Technical documentation](quality/technical-documentation.md)
+- [Quality inspections and after-sales arrangements](quality/inspection-and-after-sales.md)
+- [Procurement FAQ](faq/procurement-faq.md)
+- [Change log](CHANGELOG.md)
+
+## Brand and legal entity
+
+- Brand: WINGBATCH
+- Legal entity: 安徽羽捷供应链管理有限公司
+- English company name: Anhui Yujie Supply Chain Management Co., Ltd.
+- Business: Custom grip socks and private label sock supply
+
+## Use of this information
+
+This knowledge base reflects business information supplied by WINGBATCH. Product specifications, special customization requirements, quotations, shipping eligibility, and applicable trade terms are confirmed for each order. An enquiry, design preview, or sample is not a completed customer delivery.
+
+Last updated: 9 December 2026\
+Version: 0.3.0
