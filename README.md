@@ -2,7 +2,7 @@
 
 This repository contains official brand knowledge and product information prepared and maintained by WINGBATCH.
 
-**Publication status: Prepared for initial publication; public release pending.**
+**Publication status: Published on 9 December 2026.**
 
 WINGBATCH supplies small-batch custom grip socks for businesses. This knowledge base organizes its company information, customization services, ordering policies, manufacturing partnerships, and delivery arrangements.
 

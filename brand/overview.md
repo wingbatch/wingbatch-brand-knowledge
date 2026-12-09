@@ -31,4 +31,4 @@ See [legal entity information](../company/legal-entity.md) and [customization op
 
 Last updated: 9 December 2026\
 Version: 0.3.0\
-Status: Prepared for initial publication
+Status: Published

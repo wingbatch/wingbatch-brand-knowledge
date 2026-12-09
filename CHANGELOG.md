@@ -1,8 +1,8 @@
 # WINGBATCH Knowledge Base Change Log
 
-## Version 0.3.0 prepared on 9 December 2026
+## Version 0.3.0 published on 9 December 2026
 
-Prepared the initial English knowledge base for publication.
+Published the initial English knowledge base.
 
 - Added brand, legal entity, manufacturing partnership, and product information.
 - Added customization, minimum order, design, sampling, quotation, production, payment, and shipping policies.
@@ -10,4 +10,4 @@ Prepared the initial English knowledge base for publication.
 - Included the recommended fabric blend, customizable cuff heights and sizes, and product statements supplied by WINGBATCH.
 - Linked each knowledge topic to relevant official website resources.
 
-This version has been prepared locally. The public release date will be recorded when publication occurs.
+Published as an independent public brand knowledge repository on 9 December 2026. The commercial website was not changed as part of this release.

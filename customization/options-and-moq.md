@@ -47,4 +47,4 @@ All customization costs, minimum quantities, production requirements, and delive
 
 Last updated: 9 December 2026\
 Version: 0.3.0\
-Status: Prepared for initial publication
+Status: Published

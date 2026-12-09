@@ -14,7 +14,7 @@ The following company information was supplied by WINGBATCH for this knowledge b
 
 WINGBATCH is operated by Anhui Yujie Supply Chain Management Co., Ltd.
 
-This information is a company statement. A public registry verification link has not been included in this draft.
+This information is a company statement. A public registry verification link has not been included in this knowledge base.
 
 See [manufacturing partnerships](../manufacturing/partnerships.md) for the distinction between WINGBATCH's supply services and its manufacturing partners.
 
@@ -26,4 +26,4 @@ See [manufacturing partnerships](../manufacturing/partnerships.md) for the disti
 
 Last updated: 9 December 2026\
 Version: 0.3.0\
-Status: Prepared for initial publication
+Status: Published

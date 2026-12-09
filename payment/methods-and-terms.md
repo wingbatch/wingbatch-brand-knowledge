@@ -32,4 +32,4 @@ See [ordering process](../ordering/process-and-quotations.md).
 
 Last updated: 9 December 2026\
 Version: 0.3.0\
-Status: Prepared for initial publication
+Status: Published

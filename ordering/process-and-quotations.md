@@ -31,4 +31,4 @@ See [payment terms](../payment/methods-and-terms.md), [production lead times](pr
 
 Last updated: 9 December 2026\
 Version: 0.3.0\
-Status: Prepared for initial publication
+Status: Published

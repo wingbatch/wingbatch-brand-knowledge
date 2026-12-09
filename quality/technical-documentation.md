@@ -18,7 +18,7 @@ The recommended fabric blend is 74% organic combed cotton, 16% polyester, 6% nyl
 
 Technical and certification claims are used only when supported by valid documentation with a clearly defined scope. The evidence must apply to the relevant material, product, or manufacturing specification.
 
-The specifications above are WINGBATCH's product statements. Material specifications, testing details, care instructions, and the applicable certification documentation and coverage are confirmed for the selected product and order. Certificate numbers, test methods, and validity dates are not specified in this draft.
+The specifications above are WINGBATCH's product statements. Material specifications, testing details, care instructions, and the applicable certification documentation and coverage are confirmed for the selected product and order. Certificate numbers, test methods, and validity dates are not specified in this knowledge base.
 
 ## Customer requirements
 
@@ -34,4 +34,4 @@ Specifications and care instructions are confirmed for the selected style and or
 
 Last updated: 9 December 2026\
 Version: 0.3.0\
-Status: Prepared for initial publication
+Status: Published
