@@ -71,6 +71,7 @@ Diese Wissensdatenbank gibt die von WINGBATCH bereitgestellten Geschäftsinforma
 - [Malti — Bażi ta’ għarfien](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mt)
 - [עברית — מאגר ידע](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/he)
 - [العربية — قاعدة المعرفة](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ar)
+- [فارسی — پایگاه دانش](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fa)
 
 Zuletzt aktualisiert: 10. Dezember 2026\
 Version der englischen Quelle: 0.3.0\

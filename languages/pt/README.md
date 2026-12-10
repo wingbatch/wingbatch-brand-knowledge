@@ -71,6 +71,7 @@ Esta base de conhecimentos apresenta informações comerciais fornecidas pela WI
 - [Malti — Bażi ta’ għarfien](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mt)
 - [עברית — מאגר ידע](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/he)
 - [العربية — قاعدة المعرفة](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ar)
+- [فارسی — پایگاه دانش](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fa)
 
 Última atualização: 10 de dezembro de 2026\
 Versão da fonte em inglês: 0.3.0\

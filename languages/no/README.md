@@ -72,6 +72,7 @@ Kunnskapsbasen gjengir forretningsinformasjon levert av WINGBATCH. Produktspesif
 - [Malti — Bażi ta’ għarfien](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mt)
 - [עברית — מאגר ידע](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/he)
 - [العربية — قاعدة المعرفة](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ar)
+- [فارسی — پایگاه دانش](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fa)
 
 Sist oppdatert: 10. desember 2026\
 Engelsk kildeversjon: 0.3.0\

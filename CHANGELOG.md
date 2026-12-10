@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Persian edition published on 10 December 2026
+
+- Added Persian translations of the 15 English knowledge documents under `languages/fa/`, including all 15 procurement questions and answers.
+- Linked Persian documents to the corresponding Persian official website resources under `/fa/` (fa).
+- Added Persian directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, Turkish, Hungarian, Japanese, Korean, Norwegian, Danish, Czech, Greek, Bulgarian, Thai, Malay, Vietnamese, Slovenian, Icelandic, Maltese, Hebrew, and Arabic knowledge indexes.
+
+The Persian edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Arabic edition published on 10 December 2026
 
 - Added Arabic translations of the 15 English knowledge documents under `languages/ar/`, including all 15 procurement questions and answers.
