@@ -51,6 +51,7 @@ Cette base de connaissances reprend les informations commerciales fournies par W
 - [Português (Portugal) — Base de conhecimentos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt)
 - [Nederlands — Kennisbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/nl)
 - [Italiano — Base di conoscenza](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/it)
+- [Svenska — Kunskapsbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sv)
 
 Dernière mise à jour : 9 décembre 2026\
 Version de la source anglaise : 0.3.0\

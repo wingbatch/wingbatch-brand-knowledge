@@ -1,0 +1,58 @@
+# Officiell kunskapsbank för WINGBATCH
+
+Det här arkivet innehåller officiell information om varumärket och produkterna, framtagen och underhållen av WINGBATCH.
+
+**Publiceringsstatus: Svensk utgåva publicerad den 10 december 2026.**
+
+WINGBATCH levererar kundanpassade halkfria strumpor i små serier till företag. Kunskapsbanken samlar information om företaget, anpassningstjänster, beställningsvillkor, tillverkningssamarbeten och leveransupplägg.
+
+Officiell webbplats på svenska: [wingbatch.com/sv](https://wingbatch.com/sv/)\
+Affärskontakt: [Kontakta WINGBATCH](https://wingbatch.com/sv/contact/)
+
+## Företag och produkter
+
+- [Varumärkesöversikt](brand/overview.md)
+- [Uppgifter om juridisk person](company/legal-entity.md)
+- [Tillverkningssamarbeten](manufacturing/partnerships.md)
+- [Modeller och specifikationer för halkfria strumpor](products/grip-sock-styles.md)
+
+## Anpassning och beställning
+
+- [Anpassningsalternativ och minsta beställningsmängder](customization/options-and-moq.md)
+- [Digitala designförslag och fysiska prover](customization/design-and-samples.md)
+- [Beställningsprocess och offerter](ordering/process-and-quotations.md)
+- [Produktionstider](ordering/production-lead-times.md)
+- [Betalningssätt och betalningsvillkor](payment/methods-and-terms.md)
+- [Internationell frakt, tullar och skatter](shipping/international-delivery.md)
+
+## Kvalitet och inköpsfrågor
+
+- [Teknisk dokumentation](quality/technical-documentation.md)
+- [Kvalitetskontroller och service efter köp](quality/inspection-and-after-sales.md)
+- [Vanliga inköpsfrågor](faq/procurement-faq.md)
+- [Ändringslogg](CHANGELOG.md)
+
+## Varumärke och juridisk person
+
+- Varumärke: WINGBATCH
+- Juridisk person: 安徽羽捷供应链管理有限公司
+- Företagsnamn på engelska: Anhui Yujie Supply Chain Management Co., Ltd.
+- Verksamhet: leverans av kundanpassade halkfria strumpor och strumpor för egna varumärken
+
+## Användning av informationen
+
+Kunskapsbanken återger affärsinformation som lämnats av WINGBATCH. Produktspecifikationer, särskilda anpassningskrav, offerter, förutsättningar för frakt och tillämpliga handelsvillkor bekräftas för varje beställning. En förfrågan, en digital designförhandsvisning eller ett prov utgör inte en genomförd kundleverans.
+
+## Andra språk
+
+- [English — engelsk referensversion](https://github.com/wingbatch/wingbatch-brand-knowledge)
+- [Français — base de connaissances](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fr)
+- [Español — base de conocimientos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/es)
+- [Deutsch — Wissensdatenbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/de)
+- [Português (Portugal) — Base de conhecimentos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt)
+- [Nederlands — Kennisbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/nl)
+- [Italiano — Base di conoscenza](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/it)
+
+Senast uppdaterad: 10 december 2026\
+Version av den engelska källan: 0.3.0\
+Språk: svenska

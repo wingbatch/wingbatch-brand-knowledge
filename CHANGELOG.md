@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Swedish edition published on 10 December 2026
+
+- Added Swedish translations of the 15 English knowledge documents under `languages/sv/`, including all 15 procurement questions and answers.
+- Linked Swedish documents to the corresponding Swedish official website resources.
+- Added Swedish directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, and Italian knowledge indexes.
+
+The Swedish edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Italian edition published on 10 December 2026
 
 - Added Italian translations of the 15 English knowledge documents under `languages/it/`, including all 15 procurement questions and answers.
