@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Norwegian (Bokmål) edition published on 10 December 2026
+
+- Added Norwegian Bokmål translations of the 15 English knowledge documents under `languages/no/`, including all 15 procurement questions and answers.
+- Linked Norwegian documents to the corresponding Norwegian official website resources under `/no/` (nb-NO).
+- Added Norwegian directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, Turkish, Hungarian, Japanese, and Korean knowledge indexes.
+
+The Norwegian edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Korean edition published on 10 December 2026
 
 - Added Korean translations of the 15 English knowledge documents under `languages/ko/`, including all 15 procurement questions and answers.
