@@ -76,6 +76,7 @@ Kho kiến thức phản ánh thông tin kinh doanh do WINGBATCH cung cấp. Th�
 - [Hrvatski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hr)
 - [Eesti — Teadmistebaas](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/et)
 - [Suomi — Tietopankki](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fi)
+- [Lietuvių — Žinių bazė](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lt)
 
 Cập nhật lần cuối: 10 tháng 12 năm 2026\
 Phiên bản nguồn tiếng Anh: 0.3.0\

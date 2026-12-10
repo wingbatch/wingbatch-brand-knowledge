@@ -75,6 +75,7 @@ Deze kennisbank geeft zakelijke informatie weer die door WINGBATCH is verstrekt.
 - [Hrvatski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hr)
 - [Eesti — Teadmistebaas](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/et)
 - [Suomi — Tietopankki](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fi)
+- [Lietuvių — Žinių bazė](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lt)
 
 Laatst bijgewerkt: 10 december 2026\
 Versie van de Engelse bron: 0.3.0\

@@ -76,6 +76,7 @@ Pangkalan pengetahuan ini mencerminkan maklumat perniagaan yang diberikan oleh W
 - [Hrvatski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hr)
 - [Eesti — Teadmistebaas](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/et)
 - [Suomi — Tietopankki](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fi)
+- [Lietuvių — Žinių bazė](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lt)
 
 Dikemas kini: 10 Disember 2026\
 Versi sumber bahasa Inggeris: 0.3.0\

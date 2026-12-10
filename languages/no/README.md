@@ -76,6 +76,7 @@ Kunnskapsbasen gjengir forretningsinformasjon levert av WINGBATCH. Produktspesif
 - [Hrvatski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hr)
 - [Eesti — Teadmistebaas](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/et)
 - [Suomi — Tietopankki](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fi)
+- [Lietuvių — Žinių bazė](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lt)
 
 Sist oppdatert: 10. desember 2026\
 Engelsk kildeversjon: 0.3.0\
