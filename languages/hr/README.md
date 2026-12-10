@@ -79,6 +79,7 @@ Ova baza znanja odražava poslovne informacije koje dostavlja WINGBATCH. Specifi
 - [Lietuvių — Žinių bazė](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lt)
 - [Latviešu — Zināšanu bāze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lv)
 - [Română — Bază de cunoștințe](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ro)
+- [Srpski (latinica) — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sr)
 
 Ažurirano: 10. prosinca 2026.\
 Verzija engleskog izvora: 0.3.0\

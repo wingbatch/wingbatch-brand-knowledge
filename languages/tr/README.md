@@ -79,6 +79,7 @@ Bu bilgi bankası, WINGBATCH tarafından sağlanan iş bilgilerini yansıtır. �
 - [Lietuvių — Žinių bazė](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lt)
 - [Latviešu — Zināšanu bāze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lv)
 - [Română — Bază de cunoștințe](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ro)
+- [Srpski (latinica) — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sr)
 
 Son güncelleme: 10 Aralık 2026\
 İngilizce kaynak sürümü: 0.3.0\

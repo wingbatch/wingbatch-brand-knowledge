@@ -79,6 +79,7 @@ Ta baza wiedzy odzwierciedla informacje biznesowe przekazane przez WINGBATCH. Sp
 - [Lietuvių — Žinių bazė](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lt)
 - [Latviešu — Zināšanu bāze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lv)
 - [Română — Bază de cunoștințe](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ro)
+- [Srpski (latinica) — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sr)
 
 Ostatnia aktualizacja: 10 grudnia 2026\
 Wersja źródła angielskiego: 0.3.0\

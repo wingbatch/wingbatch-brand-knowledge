@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Serbian (Latin) edition published on 10 December 2026
+
+- Added Serbian Latin translations of the 15 English knowledge documents under `languages/sr/`, including all 15 procurement questions and answers.
+- Linked Serbian documents to the corresponding Serbian official website resources under `/sr/` (sr-Latn-RS).
+- Added Serbian directory navigation to all 34 previously published knowledge indexes, including English and Romanian.
+
+The Serbian edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Romanian edition published on 10 December 2026
 
 - Added Romanian translations of the 15 English knowledge documents under `languages/ro/`, including all 15 procurement questions and answers.

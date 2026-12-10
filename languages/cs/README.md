@@ -79,6 +79,7 @@ Tato znalostní báze odráží obchodní informace poskytnuté WINGBATCH. Speci
 - [Lietuvių — Žinių bazė](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lt)
 - [Latviešu — Zināšanu bāze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lv)
 - [Română — Bază de cunoștințe](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ro)
+- [Srpski (latinica) — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sr)
 
 Naposledy aktualizováno: 10. prosince 2026\
 Verze anglického zdroje: 0.3.0\
