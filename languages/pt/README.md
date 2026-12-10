@@ -52,6 +52,7 @@ Esta base de conhecimentos apresenta informações comerciais fornecidas pela WI
 - [Nederlands — Kennisbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/nl)
 - [Italiano — Base di conoscenza](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/it)
 - [Svenska — Kunskapsbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sv)
+- [Русский — База знаний](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ru)
 
 Última atualização: 10 de dezembro de 2026\
 Versão da fonte em inglês: 0.3.0\

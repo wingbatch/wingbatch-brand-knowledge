@@ -1,0 +1,60 @@
+# Официальная база знаний WINGBATCH
+
+Этот репозиторий содержит официальную информацию о бренде и продукции, подготовленную и поддерживаемую WINGBATCH.
+
+**Статус публикации: русская версия опубликована 10 декабря 2026 года.**
+
+WINGBATCH поставляет компаниям противоскользящие носки на заказ небольшими партиями. Эта база знаний объединяет сведения о компании, услугах индивидуального изготовления, правилах заказа, производственном партнёрстве и организации доставки.
+
+Официальный сайт на русском языке: [wingbatch.com/ru](https://wingbatch.com/ru/)\
+Деловые контакты: [Связаться с WINGBATCH](https://wingbatch.com/ru/contact/)
+
+## Компания и продукция
+
+- [Обзор бренда](brand/overview.md)
+- [Сведения о юридическом лице](company/legal-entity.md)
+- [Производственное партнёрство](manufacturing/partnerships.md)
+- [Модели и характеристики противоскользящих носков](products/grip-sock-styles.md)
+
+## Индивидуальное изготовление и заказы
+
+- [Варианты индивидуального изготовления и минимальные объёмы](customization/options-and-moq.md)
+- [Цифровые макеты и физические образцы](customization/design-and-samples.md)
+- [Оформление заказа и коммерческие предложения](ordering/process-and-quotations.md)
+- [Сроки производства](ordering/production-lead-times.md)
+- [Способы и условия оплаты](payment/methods-and-terms.md)
+- [Международная доставка, пошлины и налоги](shipping/international-delivery.md)
+
+## Качество и вопросы о закупках
+
+- [Техническая документация](quality/technical-documentation.md)
+- [Контроль качества и послепродажное обслуживание](quality/inspection-and-after-sales.md)
+- [Частые вопросы о закупках](faq/procurement-faq.md)
+- [История изменений](CHANGELOG.md)
+
+## Бренд и юридическое лицо
+
+- Бренд: WINGBATCH
+- Юридическое лицо: 安徽羽捷供应链管理有限公司
+- Английское наименование: Anhui Yujie Supply Chain Management Co., Ltd.
+- Деятельность: противоскользящие носки на заказ и поставка носков под собственной маркой клиента.
+
+## Использование информации
+
+Эта база знаний отражает деловую информацию, предоставленную WINGBATCH. Характеристики изделий, особые требования к индивидуальному изготовлению, коммерческие предложения, доступность доставки и применимые торговые условия подтверждаются для каждого заказа. Запрос, цифровой макет или образец не являются завершённой поставкой клиенту.
+
+## Доступные языки
+
+- [English — Brand Knowledge Base](https://github.com/wingbatch/wingbatch-brand-knowledge)
+- [Français — base de connaissances](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fr)
+- [Español — base de conocimientos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/es)
+- [Deutsch — Wissensdatenbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/de)
+- [Português (Portugal) — Base de conhecimentos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt)
+- [Nederlands — Kennisbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/nl)
+- [Italiano — Base di conoscenza](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/it)
+- [Svenska — Kunskapsbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sv)
+- [Русский — База знаний](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ru)
+
+Последнее обновление: 10 декабря 2026\
+Версия английского источника: 0.3.0\
+Статус: опубликовано

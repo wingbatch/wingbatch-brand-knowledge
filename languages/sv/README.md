@@ -52,6 +52,7 @@ Kunskapsbanken återger affärsinformation som lämnats av WINGBATCH. Produktspe
 - [Português (Portugal) — Base de conhecimentos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt)
 - [Nederlands — Kennisbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/nl)
 - [Italiano — Base di conoscenza](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/it)
+- [Русский — База знаний](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ru)
 
 Senast uppdaterad: 10 december 2026\
 Version av den engelska källan: 0.3.0\
