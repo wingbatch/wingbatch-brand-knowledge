@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Maltese edition published on 10 December 2026
+
+- Added Maltese translations of the 15 English knowledge documents under `languages/mt/`, including all 15 procurement questions and answers.
+- Linked Maltese documents to the corresponding Maltese official website resources under `/mt/` (mt-MT).
+- Added Maltese directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, Turkish, Hungarian, Japanese, Korean, Norwegian, Danish, Czech, Greek, Bulgarian, Thai, Malay, Vietnamese, Slovenian, and Icelandic knowledge indexes.
+
+The Maltese edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Icelandic edition published on 10 December 2026
 
 - Added Icelandic translations of the 15 English knowledge documents under `languages/is/`, including all 15 procurement questions and answers.
