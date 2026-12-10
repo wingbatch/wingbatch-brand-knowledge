@@ -65,6 +65,7 @@ WINGBATCH จัดหาถุงเท้ากันลื่นสั่ง�
 - [Ελληνικά — Βάση γνώσεων](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/el)
 - [Български — База знания](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bg)
 - [ภาษาไทย — ฐานความรู้](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/th)
+- [Bahasa Melayu (Malaysia) — Pangkalan Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ms)
 
 อัปเดตล่าสุด: 10 ธันวาคม ค.ศ. 2026\
 เวอร์ชันต้นฉบับภาษาอังกฤษ: 0.3.0\
