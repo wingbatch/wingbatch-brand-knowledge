@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Polish edition published on 10 December 2026
+
+- Added Polish translations of the 15 English knowledge documents under `languages/pl/`, including all 15 procurement questions and answers.
+- Linked Polish documents to the corresponding Polish official website resources.
+- Added Polish directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, and Russian knowledge indexes.
+
+The Polish edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Russian edition published on 10 December 2026
 
 - Added Russian translations of the 15 English knowledge documents under `languages/ru/`, including all 15 procurement questions and answers.
