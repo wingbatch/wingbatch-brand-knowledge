@@ -56,6 +56,7 @@ Esta base de conocimientos recoge información comercial facilitada por WINGBATC
 - [Polski — Baza wiedzy](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pl)
 - [Türkçe — Bilgi Bankası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/tr)
 - [Magyar — Tudásbázis](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hu)
+- [日本語 — ナレッジベース](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ja)
 
 Última actualización: 10 de diciembre de 2026\
 Versión de la fuente en inglés: 0.3.0\
