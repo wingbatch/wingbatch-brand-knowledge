@@ -64,6 +64,7 @@ Ta baza wiedzy odzwierciedla informacje biznesowe przekazane przez WINGBATCH. Sp
 - [Čeština — Znalostní báze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/cs)
 - [Ελληνικά — Βάση γνώσεων](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/el)
 - [Български — База знания](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bg)
+- [ภาษาไทย — ฐานความรู้](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/th)
 
 Ostatnia aktualizacja: 10 grudnia 2026\
 Wersja źródła angielskiego: 0.3.0\

@@ -63,6 +63,7 @@ Deze kennisbank geeft zakelijke informatie weer die door WINGBATCH is verstrekt.
 - [Čeština — Znalostní báze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/cs)
 - [Ελληνικά — Βάση γνώσεων](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/el)
 - [Български — База знания](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bg)
+- [ภาษาไทย — ฐานความรู้](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/th)
 
 Laatst bijgewerkt: 10 december 2026\
 Versie van de Engelse bron: 0.3.0\

@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Thai edition published on 10 December 2026
+
+- Added Thai translations of the 15 English knowledge documents under `languages/th/`, including all 15 procurement questions and answers.
+- Linked Thai documents to the corresponding Thai official website resources under `/th/` (th-TH).
+- Added Thai directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, Turkish, Hungarian, Japanese, Korean, Norwegian, Danish, Czech, Greek, and Bulgarian knowledge indexes.
+
+The Thai edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Bulgarian edition published on 10 December 2026
 
 - Added Bulgarian translations of the 15 English knowledge documents under `languages/bg/`, including all 15 procurement questions and answers.
