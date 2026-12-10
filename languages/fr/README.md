@@ -77,6 +77,7 @@ Cette base de connaissances reprend les informations commerciales fournies par W
 - [Suomi — Tietopankki](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fi)
 - [Lietuvių — Žinių bazė](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lt)
 - [Latviešu — Zināšanu bāze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lv)
+- [Română — Bază de cunoștințe](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ro)
 
 Dernière mise à jour : 9 décembre 2026\
 Version de la source anglaise : 0.3.0\

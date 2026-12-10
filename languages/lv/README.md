@@ -78,6 +78,7 @@ Darījumu kontakti: [Sazinieties ar WINGBATCH](https://wingbatch.com/lv/contact/
 - [Suomi — Tietopankki](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fi)
 - [Lietuvių — Žinių bazė](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lt)
 - [Latviešu — Zināšanu bāze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lv)
+- [Română — Bază de cunoștințe](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ro)
 
 Atjaunināts: 2026. gada 10. decembrī\
 Angļu avota versija: 0.3.0\

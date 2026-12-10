@@ -78,6 +78,7 @@ Din il-bażi ta’ għarfien tirrifletti informazzjoni kummerċjali pprovduta mi
 - [Suomi — Tietopankki](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fi)
 - [Lietuvių — Žinių bazė](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lt)
 - [Latviešu — Zināšanu bāze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lv)
+- [Română — Bază de cunoștințe](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ro)
 
 Aġġornat l-aħħar: 10 ta’ Diċembru 2026\
 Verżjoni tas-sors bl-Ingliż: 0.3.0\

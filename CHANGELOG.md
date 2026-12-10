@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Romanian edition published on 10 December 2026
+
+- Added Romanian translations of the 15 English knowledge documents under `languages/ro/`, including all 15 procurement questions and answers.
+- Linked Romanian documents to the corresponding Romanian official website resources under `/ro/` (ro).
+- Added Romanian directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, Turkish, Hungarian, Japanese, Korean, Norwegian, Danish, Czech, Greek, Bulgarian, Thai, Malay, Vietnamese, Slovenian, Icelandic, Maltese, Hebrew, Arabic, Persian, Croatian, Estonian, Finnish, Lithuanian, and Latvian knowledge indexes.
+
+The Romanian edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Latvian edition published on 10 December 2026
 
 - Added Latvian translations of the 15 English knowledge documents under `languages/lv/`, including all 15 procurement questions and answers.
