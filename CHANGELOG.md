@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Spanish edition published on 10 December 2026
+
+- Added Spanish translations of the 15 English knowledge documents under `languages/es/`, including all 15 procurement questions and answers.
+- Linked Spanish documents to the corresponding Spanish official website resources.
+- Added Spanish directory navigation to the English and French knowledge indexes.
+
+The Spanish edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Language directory navigation updated on 9 December 2026
 
 Language entry links now open the repository or the relevant language directory, showing the file list and rendered README together. Knowledge content is unchanged.

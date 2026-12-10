@@ -46,6 +46,7 @@ Cette base de connaissances reprend les informations commerciales fournies par W
 ## Autres langues
 
 - [English — version anglaise de référence](https://github.com/wingbatch/wingbatch-brand-knowledge)
+- [Español — base de conocimientos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/es)
 
 Dernière mise à jour : 9 décembre 2026\
 Version de la source anglaise : 0.3.0\

@@ -11,8 +11,9 @@ Business contact: [Contact WINGBATCH](https://wingbatch.com/contact/)
 
 ## Available languages
 
-- [English — current page](README.md)
+- [English — current page](https://github.com/wingbatch/wingbatch-brand-knowledge)
 - [Français — base de connaissances](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fr)
+- [Español — base de conocimientos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/es)
 
 ## Company and products
 
