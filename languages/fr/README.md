@@ -65,6 +65,7 @@ Cette base de connaissances reprend les informations commerciales fournies par W
 - [Български — База знания](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bg)
 - [ภาษาไทย — ฐานความรู้](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/th)
 - [Bahasa Melayu (Malaysia) — Pangkalan Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ms)
+- [Tiếng Việt — Kho kiến thức](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/vi)
 
 Dernière mise à jour : 9 décembre 2026\
 Version de la source anglaise : 0.3.0\

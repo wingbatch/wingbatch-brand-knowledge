@@ -66,6 +66,7 @@ WINGBATCH доставя на бизнес клиенти противоплъз
 - [Български — База знания](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bg)
 - [ภาษาไทย — ฐานความรู้](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/th)
 - [Bahasa Melayu (Malaysia) — Pangkalan Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ms)
+- [Tiếng Việt — Kho kiến thức](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/vi)
 
 Последна актуализация: 10 декември 2026 г.\
 Версия на английския източник: 0.3.0\

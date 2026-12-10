@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Vietnamese edition published on 10 December 2026
+
+- Added Vietnamese translations of the 15 English knowledge documents under `languages/vi/`, including all 15 procurement questions and answers.
+- Linked Vietnamese documents to the corresponding Vietnamese official website resources under `/vi/` (vi-VN).
+- Added Vietnamese directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, Turkish, Hungarian, Japanese, Korean, Norwegian, Danish, Czech, Greek, Bulgarian, Thai, and Malay knowledge indexes.
+
+The Vietnamese edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Malay (Malaysia) edition published on 10 December 2026
 
 - Added Malaysian Malay translations of the 15 English knowledge documents under `languages/ms/`, including all 15 procurement questions and answers.
