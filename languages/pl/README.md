@@ -62,6 +62,7 @@ Ta baza wiedzy odzwierciedla informacje biznesowe przekazane przez WINGBATCH. Sp
 - [Norsk (bokmål) — Kunnskapsbase](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/no)
 - [Dansk — Vidensbase](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/da)
 - [Čeština — Znalostní báze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/cs)
+- [Ελληνικά — Βάση γνώσεων](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/el)
 
 Ostatnia aktualizacja: 10 grudnia 2026\
 Wersja źródła angielskiego: 0.3.0\

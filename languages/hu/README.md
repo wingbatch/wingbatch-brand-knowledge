@@ -62,6 +62,7 @@ Ez a tudásbázis a WINGBATCH által szolgáltatott üzleti információkat tük
 - [Norsk (bokmål) — Kunnskapsbase](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/no)
 - [Dansk — Vidensbase](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/da)
 - [Čeština — Znalostní báze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/cs)
+- [Ελληνικά — Βάση γνώσεων](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/el)
 
 Utolsó frissítés: 2026. december 10.\
 Az angol forrás verziója: 0.3.0\

@@ -61,6 +61,7 @@ Diese Wissensdatenbank gibt die von WINGBATCH bereitgestellten Geschäftsinforma
 - [Norsk (bokmål) — Kunnskapsbase](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/no)
 - [Dansk — Vidensbase](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/da)
 - [Čeština — Znalostní báze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/cs)
+- [Ελληνικά — Βάση γνώσεων](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/el)
 
 Zuletzt aktualisiert: 10. Dezember 2026\
 Version der englischen Quelle: 0.3.0\

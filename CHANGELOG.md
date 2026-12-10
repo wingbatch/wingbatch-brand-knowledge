@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Greek edition published on 10 December 2026
+
+- Added Greek translations of the 15 English knowledge documents under `languages/el/`, including all 15 procurement questions and answers.
+- Linked Greek documents to the corresponding Greek official website resources under `/el/` (el-GR).
+- Added Greek directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, Turkish, Hungarian, Japanese, Korean, Norwegian, Danish, and Czech knowledge indexes.
+
+The Greek edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Czech edition published on 10 December 2026
 
 - Added Czech translations of the 15 English knowledge documents under `languages/cs/`, including all 15 procurement questions and answers.
