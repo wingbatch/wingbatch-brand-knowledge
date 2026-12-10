@@ -67,6 +67,7 @@ Bu bilgi bankası, WINGBATCH tarafından sağlanan iş bilgilerini yansıtır. �
 - [ภาษาไทย — ฐานความรู้](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/th)
 - [Bahasa Melayu (Malaysia) — Pangkalan Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ms)
 - [Tiếng Việt — Kho kiến thức](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/vi)
+- [Slovenščina — Zbirka znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sl)
 
 Son güncelleme: 10 Aralık 2026\
 İngilizce kaynak sürümü: 0.3.0\

@@ -67,6 +67,7 @@ WINGBATCH는 기업에 맞춤형 미끄럼 방지 양말을 소량으로 공급�
 - [ภาษาไทย — ฐานความรู้](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/th)
 - [Bahasa Melayu (Malaysia) — Pangkalan Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ms)
 - [Tiếng Việt — Kho kiến thức](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/vi)
+- [Slovenščina — Zbirka znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sl)
 
 최종 업데이트: 2026년 12월 10일\
 영문 원본 버전: 0.3.0\

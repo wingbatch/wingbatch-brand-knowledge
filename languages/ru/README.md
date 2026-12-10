@@ -67,6 +67,7 @@ WINGBATCH поставляет компаниям противоскользящ
 - [ภาษาไทย — ฐานความรู้](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/th)
 - [Bahasa Melayu (Malaysia) — Pangkalan Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ms)
 - [Tiếng Việt — Kho kiến thức](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/vi)
+- [Slovenščina — Zbirka znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sl)
 
 Последнее обновление: 10 декабря 2026\
 Версия английского источника: 0.3.0\

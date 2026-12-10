@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Slovenian edition published on 10 December 2026
+
+- Added Slovenian translations of the 15 English knowledge documents under `languages/sl/`, including all 15 procurement questions and answers.
+- Linked Slovenian documents to the corresponding Slovenian official website resources under `/sl/` (sl-SI).
+- Added Slovenian directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, Turkish, Hungarian, Japanese, Korean, Norwegian, Danish, Czech, Greek, Bulgarian, Thai, Malay, and Vietnamese knowledge indexes.
+
+The Slovenian edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Vietnamese edition published on 10 December 2026
 
 - Added Vietnamese translations of the 15 English knowledge documents under `languages/vi/`, including all 15 procurement questions and answers.
