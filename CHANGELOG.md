@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Icelandic edition published on 10 December 2026
+
+- Added Icelandic translations of the 15 English knowledge documents under `languages/is/`, including all 15 procurement questions and answers.
+- Linked Icelandic documents to the corresponding Icelandic official website resources under `/is/` (is-IS).
+- Added Icelandic directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, Turkish, Hungarian, Japanese, Korean, Norwegian, Danish, Czech, Greek, Bulgarian, Thai, Malay, Vietnamese, and Slovenian knowledge indexes.
+
+The Icelandic edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Slovenian edition published on 10 December 2026
 
 - Added Slovenian translations of the 15 English knowledge documents under `languages/sl/`, including all 15 procurement questions and answers.

@@ -1,0 +1,76 @@
+# Opinber þekkingargrunnur WINGBATCH
+
+Þetta gagnasafn inniheldur opinbera þekkingu um vörumerkið og vöruupplýsingar sem WINGBATCH útbýr og viðheldur.
+
+**Birtingarstaða: Íslenska útgáfan var birt 10. desember 2026.**
+
+WINGBATCH útvegar sérsniðna gripsokka í litlum lotum fyrir fyrirtæki. Þessi þekkingargrunnur skipuleggur upplýsingar um fyrirtækið, sérsniðsþjónustu, pöntunarreglur, framleiðslusamstarf og afhendingarfyrirkomulag.
+
+Opinber íslenskur vefur: [wingbatch.com/is](https://wingbatch.com/is/)\
+Viðskiptasamskipti: [Hafa samband við WINGBATCH](https://wingbatch.com/is/contact/)
+
+## Fyrirtæki og vörur
+
+- [Um vörumerkið](brand/overview.md)
+- [Upplýsingar um lögaðila](company/legal-entity.md)
+- [Framleiðslusamstarf](manufacturing/partnerships.md)
+- [Gerðir og vörulýsingar gripsokka](products/grip-sock-styles.md)
+
+## Sérsnið og pantanir
+
+- [Sérsnið og lágmarkspantanir](customization/options-and-moq.md)
+- [Stafræn hönnun og efnisleg sýni](customization/design-and-samples.md)
+- [Pöntunarferli og tilboð](ordering/process-and-quotations.md)
+- [Framleiðslutími](ordering/production-lead-times.md)
+- [Greiðslumátar og greiðsluskilmálar](payment/methods-and-terms.md)
+- [Alþjóðlegir flutningar, tollar og skattar](shipping/international-delivery.md)
+
+## Gæði og innkaupaspurningar
+
+- [Tæknigögn](quality/technical-documentation.md)
+- [Gæðaskoðun og þjónusta eftir sölu](quality/inspection-and-after-sales.md)
+- [Algengar spurningar um innkaup](faq/procurement-faq.md)
+- [Breytingaskrá](CHANGELOG.md)
+
+## Vörumerki og lögaðili
+
+- Vörumerki: WINGBATCH
+- Lögaðili: 安徽羽捷供应链管理有限公司
+- Heiti fyrirtækis á ensku: Anhui Yujie Supply Chain Management Co., Ltd.
+- Starfsemi: sérsniðnir gripsokkar og sokkabirgðir fyrir eigin vörumerki viðskiptavina.
+
+## Notkun upplýsinganna
+
+Þessi þekkingargrunnur endurspeglar viðskiptaupplýsingar frá WINGBATCH. Vörulýsingar, sérstakar sérsniðskröfur, tilboð, flutningsgjaldgengi og gildandi viðskiptaskilmálar eru staðfest fyrir hverja pöntun. Fyrirspurn, forsýning á hönnun eða sýni er ekki lokið afhendingarverkefni fyrir viðskiptavin.
+
+## Tiltæk tungumál
+
+- [English — Brand Knowledge Base](https://github.com/wingbatch/wingbatch-brand-knowledge)
+- [Français — base de connaissances](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fr)
+- [Español — base de conocimientos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/es)
+- [Deutsch — Wissensdatenbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/de)
+- [Português (Portugal) — Base de conhecimentos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt)
+- [Nederlands — Kennisbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/nl)
+- [Italiano — Base di conoscenza](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/it)
+- [Svenska — Kunskapsbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sv)
+- [Русский — База знаний](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ru)
+- [Polski — Baza wiedzy](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pl)
+- [Türkçe — Bilgi Bankası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/tr)
+- [Magyar — Tudásbázis](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hu)
+- [日本語 — ナレッジベース](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ja)
+- [한국어 — 지식 베이스](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ko)
+- [Norsk (bokmål) — Kunnskapsbase](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/no)
+- [Dansk — Vidensbase](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/da)
+- [Čeština — Znalostní báze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/cs)
+- [Ελληνικά — Βάση γνώσεων](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/el)
+- [Български — База знания](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bg)
+- [ภาษาไทย — ฐานความรู้](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/th)
+- [Bahasa Melayu (Malaysia) — Pangkalan Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ms)
+- [Tiếng Việt — Kho kiến thức](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/vi)
+- [Slovenščina — Zbirka znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sl)
+- [Íslenska — Þekkingargrunnur](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/is)
+
+Síðast uppfært: 10. desember 2026\
+Útgáfa ensks frumtexta: 0.3.0\
+Staða: birt\
+Tungumál: íslenska

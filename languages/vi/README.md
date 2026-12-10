@@ -68,6 +68,7 @@ Kho kiến thức phản ánh thông tin kinh doanh do WINGBATCH cung cấp. Th�
 - [Bahasa Melayu (Malaysia) — Pangkalan Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ms)
 - [Tiếng Việt — Kho kiến thức](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/vi)
 - [Slovenščina — Zbirka znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sl)
+- [Íslenska — Þekkingargrunnur](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/is)
 
 Cập nhật lần cuối: 10 tháng 12 năm 2026\
 Phiên bản nguồn tiếng Anh: 0.3.0\
