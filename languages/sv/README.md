@@ -73,6 +73,7 @@ Kunskapsbanken återger affärsinformation som lämnats av WINGBATCH. Produktspe
 - [العربية — قاعدة المعرفة](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ar)
 - [فارسی — پایگاه دانش](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fa)
 - [Hrvatski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hr)
+- [Eesti — Teadmistebaas](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/et)
 
 Senast uppdaterad: 10 december 2026\
 Version av den engelska källan: 0.3.0\

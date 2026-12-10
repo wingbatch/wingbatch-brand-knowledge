@@ -74,6 +74,7 @@ Denne vidensbase gengiver forretningsoplysninger leveret af WINGBATCH. Produktsp
 - [العربية — قاعدة المعرفة](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ar)
 - [فارسی — پایگاه دانش](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fa)
 - [Hrvatski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hr)
+- [Eesti — Teadmistebaas](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/et)
 
 Senest opdateret: 10. december 2026\
 Engelsk kildeversion: 0.3.0\

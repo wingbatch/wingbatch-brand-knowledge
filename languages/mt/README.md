@@ -74,6 +74,7 @@ Din il-bażi ta’ għarfien tirrifletti informazzjoni kummerċjali pprovduta mi
 - [العربية — قاعدة المعرفة](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ar)
 - [فارسی — پایگاه دانش](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fa)
 - [Hrvatski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hr)
+- [Eesti — Teadmistebaas](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/et)
 
 Aġġornat l-aħħar: 10 ta’ Diċembru 2026\
 Verżjoni tas-sors bl-Ingliż: 0.3.0\
