@@ -1,0 +1,55 @@
+# Base de conhecimentos oficial da WINGBATCH
+
+Este repositório contém informações oficiais sobre a marca e os produtos, preparadas e mantidas pela WINGBATCH.
+
+**Estado de publicação: edição em português de Portugal publicada em 10 de dezembro de 2026.**
+
+A WINGBATCH fornece meias antiderrapantes personalizadas em pequenas séries para empresas. Esta base de conhecimentos reúne informações sobre a empresa, os serviços de personalização, as condições de encomenda, as parcerias de fabrico e as modalidades de entrega.
+
+Site oficial em português de Portugal: [wingbatch.com/pt](https://wingbatch.com/pt/)\
+Contacto comercial: [Contactar a WINGBATCH](https://wingbatch.com/pt/contact/)
+
+## Empresa e produtos
+
+- [Apresentação da marca](brand/overview.md)
+- [Informações sobre a entidade jurídica](company/legal-entity.md)
+- [Parcerias de fabrico](manufacturing/partnerships.md)
+- [Modelos e especificações das meias antiderrapantes](products/grip-sock-styles.md)
+
+## Personalização e encomendas
+
+- [Opções de personalização e quantidades mínimas](customization/options-and-moq.md)
+- [Propostas digitais e amostras físicas](customization/design-and-samples.md)
+- [Processo de encomenda e orçamentos](ordering/process-and-quotations.md)
+- [Prazos de produção](ordering/production-lead-times.md)
+- [Métodos e condições de pagamento](payment/methods-and-terms.md)
+- [Envio internacional, direitos aduaneiros e impostos](shipping/international-delivery.md)
+
+## Qualidade e questões de compra
+
+- [Documentação técnica](quality/technical-documentation.md)
+- [Inspeções de qualidade e assistência pós-venda](quality/inspection-and-after-sales.md)
+- [Perguntas frequentes sobre compras](faq/procurement-faq.md)
+- [Histórico de atualizações](CHANGELOG.md)
+
+## Marca e entidade jurídica
+
+- Marca: WINGBATCH
+- Entidade jurídica: 安徽羽捷供应链管理有限公司
+- Denominação da empresa em inglês: Anhui Yujie Supply Chain Management Co., Ltd.
+- Atividade: fornecimento de meias antiderrapantes personalizadas e de meias de marca própria
+
+## Utilização destas informações
+
+Esta base de conhecimentos apresenta informações comerciais fornecidas pela WINGBATCH. As especificações dos produtos, os requisitos especiais de personalização, os orçamentos, a elegibilidade para envio e as condições comerciais aplicáveis são confirmados para cada encomenda. Uma consulta, uma proposta de design ou uma amostra não constitui uma entrega concluída a um cliente.
+
+## Outros idiomas
+
+- [English — versão de referência em inglês](https://github.com/wingbatch/wingbatch-brand-knowledge)
+- [Français — base de connaissances](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fr)
+- [Español — base de conocimientos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/es)
+- [Deutsch — Wissensdatenbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/de)
+
+Última atualização: 10 de dezembro de 2026\
+Versão da fonte em inglês: 0.3.0\
+Idioma: português de Portugal (pt-PT)

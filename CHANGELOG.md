@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Portuguese (Portugal) edition published on 10 December 2026
+
+- Added European Portuguese (pt-PT) translations of the 15 English knowledge documents under `languages/pt/`, including all 15 procurement questions and answers.
+- Linked the documents to the corresponding `/pt/` official website resources.
+- Added Portuguese (Portugal) directory navigation to the English, French, Spanish, and German knowledge indexes.
+
+This edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## German edition published on 10 December 2026
 
 - Added German translations of the 15 English knowledge documents under `languages/de/`, including all 15 procurement questions and answers.
