@@ -57,6 +57,7 @@ Esta base de conhecimentos apresenta informações comerciais fornecidas pela WI
 - [Türkçe — Bilgi Bankası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/tr)
 - [Magyar — Tudásbázis](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hu)
 - [日本語 — ナレッジベース](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ja)
+- [한국어 — 지식 베이스](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ko)
 
 Última atualização: 10 de dezembro de 2026\
 Versão da fonte em inglês: 0.3.0\

@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Korean edition published on 10 December 2026
+
+- Added Korean translations of the 15 English knowledge documents under `languages/ko/`, including all 15 procurement questions and answers.
+- Linked Korean documents to the corresponding Korean official website resources.
+- Added Korean directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, Turkish, Hungarian, and Japanese knowledge indexes.
+
+The Korean edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Japanese edition published on 10 December 2026
 
 - Added Japanese translations of the 15 English knowledge documents under `languages/ja/`, including all 15 procurement questions and answers.
