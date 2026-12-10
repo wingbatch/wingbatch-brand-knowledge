@@ -21,6 +21,7 @@ Business contact: [Contact WINGBATCH](https://wingbatch.com/contact/)
 - [Svenska — Kunskapsbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sv)
 - [Русский — База знаний](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ru)
 - [Polski — Baza wiedzy](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pl)
+- [Türkçe — Bilgi Bankası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/tr)
 
 ## Company and products
 

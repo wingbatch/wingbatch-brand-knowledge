@@ -1,0 +1,62 @@
+# WINGBATCH Resmî Bilgi Bankası
+
+Bu depo, WINGBATCH tarafından hazırlanan ve güncel tutulan resmî marka bilgilerini ve ürün bilgilerini içerir.
+
+**Yayın durumu: Türkçe sürüm 10 Aralık 2026 tarihinde yayımlandı.**
+
+WINGBATCH, işletmelere küçük partiler hâlinde kişiye özel kaydırmaz çoraplar tedarik eder. Bu bilgi bankası şirket bilgilerini, özelleştirme hizmetlerini, sipariş politikalarını, üretim ortaklıklarını ve teslimat düzenlemelerini bir araya getirir.
+
+Türkçe resmî web sitesi: [wingbatch.com/tr](https://wingbatch.com/tr/)\
+İş iletişimi: [WINGBATCH ile iletişim](https://wingbatch.com/tr/contact/)
+
+## Şirket ve ürünler
+
+- [Markaya genel bakış](brand/overview.md)
+- [Tüzel kişi bilgileri](company/legal-entity.md)
+- [Üretim ortaklıkları](manufacturing/partnerships.md)
+- [Kaydırmaz çorap modelleri ve özellikleri](products/grip-sock-styles.md)
+
+## Özelleştirme ve sipariş
+
+- [Özelleştirme seçenekleri ve minimum siparişler](customization/options-and-moq.md)
+- [Dijital tasarımlar ve fiziksel numuneler](customization/design-and-samples.md)
+- [Sipariş süreci ve fiyat teklifleri](ordering/process-and-quotations.md)
+- [Üretim süreleri](ordering/production-lead-times.md)
+- [Ödeme yöntemleri ve koşulları](payment/methods-and-terms.md)
+- [Uluslararası gönderim, gümrük vergileri ve diğer vergiler](shipping/international-delivery.md)
+
+## Kalite ve satın alma soruları
+
+- [Teknik belgeler](quality/technical-documentation.md)
+- [Kalite kontrolleri ve satış sonrası düzenlemeler](quality/inspection-and-after-sales.md)
+- [Satın alma hakkında sık sorulan sorular](faq/procurement-faq.md)
+- [Değişiklik günlüğü](CHANGELOG.md)
+
+## Marka ve tüzel kişi
+
+- Marka: WINGBATCH
+- Tüzel kişi: 安徽羽捷供应链管理有限公司
+- İngilizce şirket adı: Anhui Yujie Supply Chain Management Co., Ltd.
+- Faaliyet: kişiye özel kaydırmaz çoraplar ve özel markalı çorap tedariki.
+
+## Bu bilgilerin kullanımı
+
+Bu bilgi bankası, WINGBATCH tarafından sağlanan iş bilgilerini yansıtır. Ürün özellikleri, özel özelleştirme gereksinimleri, fiyat teklifleri, gönderim uygunluğu ve geçerli ticari koşullar her sipariş için teyit edilir. Bir talep, tasarım önizlemesi veya numune, tamamlanmış müşteri teslimatı değildir.
+
+## Mevcut diller
+
+- [English — Brand Knowledge Base](https://github.com/wingbatch/wingbatch-brand-knowledge)
+- [Français — base de connaissances](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fr)
+- [Español — base de conocimientos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/es)
+- [Deutsch — Wissensdatenbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/de)
+- [Português (Portugal) — Base de conhecimentos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt)
+- [Nederlands — Kennisbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/nl)
+- [Italiano — Base di conoscenza](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/it)
+- [Svenska — Kunskapsbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sv)
+- [Русский — База знаний](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ru)
+- [Polski — Baza wiedzy](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pl)
+- [Türkçe — Bilgi Bankası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/tr)
+
+Son güncelleme: 10 Aralık 2026\
+İngilizce kaynak sürümü: 0.3.0\
+Durum: yayımlandı

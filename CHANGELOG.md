@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Turkish edition published on 10 December 2026
+
+- Added Turkish translations of the 15 English knowledge documents under `languages/tr/`, including all 15 procurement questions and answers.
+- Linked Turkish documents to the corresponding Turkish official website resources.
+- Added Turkish directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, and Polish knowledge indexes.
+
+The Turkish edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Polish edition published on 10 December 2026
 
 - Added Polish translations of the 15 English knowledge documents under `languages/pl/`, including all 15 procurement questions and answers.
