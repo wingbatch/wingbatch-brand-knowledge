@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Finnish edition published on 10 December 2026
+
+- Added Finnish translations of the 15 English knowledge documents under `languages/fi/`, including all 15 procurement questions and answers.
+- Linked Finnish documents to the corresponding Finnish official website resources under `/fi/` (fi).
+- Added Finnish directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, Turkish, Hungarian, Japanese, Korean, Norwegian, Danish, Czech, Greek, Bulgarian, Thai, Malay, Vietnamese, Slovenian, Icelandic, Maltese, Hebrew, Arabic, Persian, Croatian, and Estonian knowledge indexes.
+
+The Finnish edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Estonian edition published on 10 December 2026
 
 - Added Estonian translations of the 15 English knowledge documents under `languages/et/`, including all 15 procurement questions and answers.

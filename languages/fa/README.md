@@ -75,6 +75,7 @@
 - [فارسی — پایگاه دانش](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fa)
 - [Hrvatski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hr)
 - [Eesti — Teadmistebaas](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/et)
+- [Suomi — Tietopankki](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fi)
 
 تاریخ به‌روزرسانی: 10 دسامبر 2026 میلادی\
 نسخه منبع انگلیسی: 0.3.0\
