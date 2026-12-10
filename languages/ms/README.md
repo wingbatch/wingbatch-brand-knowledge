@@ -70,6 +70,7 @@ Pangkalan pengetahuan ini mencerminkan maklumat perniagaan yang diberikan oleh W
 - [Slovenščina — Zbirka znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sl)
 - [Íslenska — Þekkingargrunnur](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/is)
 - [Malti — Bażi ta’ għarfien](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mt)
+- [עברית — מאגר ידע](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/he)
 
 Dikemas kini: 10 Disember 2026\
 Versi sumber bahasa Inggeris: 0.3.0\

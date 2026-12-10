@@ -70,6 +70,7 @@ WINGBATCHは、事業者向けにオリジナル滑り止めソックスを小�
 - [Slovenščina — Zbirka znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sl)
 - [Íslenska — Þekkingargrunnur](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/is)
 - [Malti — Bażi ta’ għarfien](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mt)
+- [עברית — מאגר ידע](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/he)
 
 最終更新：2026年12月10日\
 英語原文のバージョン：0.3.0\

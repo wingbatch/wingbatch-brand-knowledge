@@ -70,6 +70,7 @@ Bu bilgi bankası, WINGBATCH tarafından sağlanan iş bilgilerini yansıtır. �
 - [Slovenščina — Zbirka znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sl)
 - [Íslenska — Þekkingargrunnur](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/is)
 - [Malti — Bażi ta’ għarfien](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mt)
+- [עברית — מאגר ידע](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/he)
 
 Son güncelleme: 10 Aralık 2026\
 İngilizce kaynak sürümü: 0.3.0\

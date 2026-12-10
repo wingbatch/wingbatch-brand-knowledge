@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Hebrew edition published on 10 December 2026
+
+- Added Hebrew translations of the 15 English knowledge documents under `languages/he/`, including all 15 procurement questions and answers.
+- Linked Hebrew documents to the corresponding Hebrew official website resources under `/he/` (he-IL).
+- Added Hebrew directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, Turkish, Hungarian, Japanese, Korean, Norwegian, Danish, Czech, Greek, Bulgarian, Thai, Malay, Vietnamese, Slovenian, Icelandic, and Maltese knowledge indexes.
+
+The Hebrew edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Maltese edition published on 10 December 2026
 
 - Added Maltese translations of the 15 English knowledge documents under `languages/mt/`, including all 15 procurement questions and answers.
