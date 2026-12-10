@@ -56,6 +56,7 @@ WINGBATCH поставляет компаниям противоскользящ
 - [Русский — База знаний](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ru)
 - [Polski — Baza wiedzy](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pl)
 - [Türkçe — Bilgi Bankası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/tr)
+- [Magyar — Tudásbázis](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hu)
 
 Последнее обновление: 10 декабря 2026\
 Версия английского источника: 0.3.0\

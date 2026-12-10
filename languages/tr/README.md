@@ -56,6 +56,7 @@ Bu bilgi bankası, WINGBATCH tarafından sağlanan iş bilgilerini yansıtır. �
 - [Русский — База знаний](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ru)
 - [Polski — Baza wiedzy](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pl)
 - [Türkçe — Bilgi Bankası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/tr)
+- [Magyar — Tudásbázis](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hu)
 
 Son güncelleme: 10 Aralık 2026\
 İngilizce kaynak sürümü: 0.3.0\

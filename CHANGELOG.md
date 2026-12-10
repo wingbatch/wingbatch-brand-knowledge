@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Hungarian edition published on 10 December 2026
+
+- Added Hungarian translations of the 15 English knowledge documents under `languages/hu/`, including all 15 procurement questions and answers.
+- Linked Hungarian documents to the corresponding Hungarian official website resources.
+- Added Hungarian directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, and Turkish knowledge indexes.
+
+The Hungarian edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Turkish edition published on 10 December 2026
 
 - Added Turkish translations of the 15 English knowledge documents under `languages/tr/`, including all 15 procurement questions and answers.

@@ -1,0 +1,63 @@
+# A WINGBATCH hivatalos tudásbázisa
+
+Ez az adattár a WINGBATCH által összeállított és karbantartott hivatalos márka- és termékinformációkat tartalmazza.
+
+**Közzétételi állapot: a magyar változat megjelent 2026. december 10-én.**
+
+A WINGBATCH kis szériában szállít egyedi csúszásgátló zoknikat vállalkozásoknak. Ez a tudásbázis a cégadatokat, testreszabási szolgáltatásokat, rendelési szabályokat, gyártási partnerségeket és szállítási megállapodásokat rendszerezi.
+
+Hivatalos magyar weboldal: [wingbatch.com/hu](https://wingbatch.com/hu/)\
+Üzleti kapcsolat: [Kapcsolat a WINGBATCH vállalattal](https://wingbatch.com/hu/contact/)
+
+## Vállalat és termékek
+
+- [A márka bemutatása](brand/overview.md)
+- [A jogi személy adatai](company/legal-entity.md)
+- [Gyártási partnerségek](manufacturing/partnerships.md)
+- [Csúszásgátló zoknifazonok és specifikációk](products/grip-sock-styles.md)
+
+## Testreszabás és rendelés
+
+- [Testreszabási lehetőségek és minimális rendelési mennyiségek](customization/options-and-moq.md)
+- [Digitális tervek és fizikai mintadarabok](customization/design-and-samples.md)
+- [Rendelési folyamat és árajánlatok](ordering/process-and-quotations.md)
+- [Gyártási határidők](ordering/production-lead-times.md)
+- [Fizetési módok és feltételek](payment/methods-and-terms.md)
+- [Nemzetközi szállítás, vámok és adók](shipping/international-delivery.md)
+
+## Minőség és beszerzési kérdések
+
+- [Műszaki dokumentáció](quality/technical-documentation.md)
+- [Minőségellenőrzés és értékesítés utáni ügyintézés](quality/inspection-and-after-sales.md)
+- [Beszerzési gyakori kérdések](faq/procurement-faq.md)
+- [Változásnapló](CHANGELOG.md)
+
+## Márka és jogi személy
+
+- Márka: WINGBATCH
+- Jogi személy: 安徽羽捷供应链管理有限公司
+- Angol cégnév: Anhui Yujie Supply Chain Management Co., Ltd.
+- Tevékenység: egyedi csúszásgátló zoknik és saját márkás zoknik szállítása.
+
+## Az információk használata
+
+Ez a tudásbázis a WINGBATCH által szolgáltatott üzleti információkat tükrözi. A termékspecifikációkat, különleges testreszabási igényeket, árajánlatokat, szállítási jogosultságot és alkalmazandó kereskedelmi feltételeket rendelésenként megerősítik. Egy érdeklődés, látványterv vagy mintadarab nem jelent teljesített ügyfélszállítást.
+
+## Elérhető nyelvek
+
+- [English — Brand Knowledge Base](https://github.com/wingbatch/wingbatch-brand-knowledge)
+- [Français — base de connaissances](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fr)
+- [Español — base de conocimientos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/es)
+- [Deutsch — Wissensdatenbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/de)
+- [Português (Portugal) — Base de conhecimentos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt)
+- [Nederlands — Kennisbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/nl)
+- [Italiano — Base di conoscenza](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/it)
+- [Svenska — Kunskapsbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sv)
+- [Русский — База знаний](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ru)
+- [Polski — Baza wiedzy](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pl)
+- [Türkçe — Bilgi Bankası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/tr)
+- [Magyar — Tudásbázis](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hu)
+
+Utolsó frissítés: 2026. december 10.\
+Az angol forrás verziója: 0.3.0\
+Állapot: közzétéve
