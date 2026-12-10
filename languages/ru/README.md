@@ -71,6 +71,7 @@ WINGBATCH поставляет компаниям противоскользящ
 - [Íslenska — Þekkingargrunnur](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/is)
 - [Malti — Bażi ta’ għarfien](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mt)
 - [עברית — מאגר ידע](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/he)
+- [العربية — قاعدة المعرفة](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ar)
 
 Последнее обновление: 10 декабря 2026\
 Версия английского источника: 0.3.0\

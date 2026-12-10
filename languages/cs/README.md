@@ -71,6 +71,7 @@ Tato znalostní báze odráží obchodní informace poskytnuté WINGBATCH. Speci
 - [Íslenska — Þekkingargrunnur](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/is)
 - [Malti — Bażi ta’ għarfien](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mt)
 - [עברית — מאגר ידע](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/he)
+- [العربية — قاعدة المعرفة](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ar)
 
 Naposledy aktualizováno: 10. prosince 2026\
 Verze anglického zdroje: 0.3.0\

@@ -71,6 +71,7 @@ Ta zbirka znanja odraža poslovne informacije, ki jih je posredoval WINGBATCH. S
 - [Íslenska — Þekkingargrunnur](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/is)
 - [Malti — Bażi ta’ għarfien](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mt)
 - [עברית — מאגר ידע](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/he)
+- [العربية — قاعدة المعرفة](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ar)
 
 Nazadnje posodobljeno: 10. december 2026\
 Različica angleškega vira: 0.3.0\

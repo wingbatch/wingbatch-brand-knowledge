@@ -71,6 +71,7 @@ Bu bilgi bankası, WINGBATCH tarafından sağlanan iş bilgilerini yansıtır. �
 - [Íslenska — Þekkingargrunnur](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/is)
 - [Malti — Bażi ta’ għarfien](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mt)
 - [עברית — מאגר ידע](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/he)
+- [العربية — قاعدة المعرفة](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ar)
 
 Son güncelleme: 10 Aralık 2026\
 İngilizce kaynak sürümü: 0.3.0\

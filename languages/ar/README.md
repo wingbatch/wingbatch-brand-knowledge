@@ -1,0 +1,79 @@
+# قاعدة المعرفة الرسمية لعلامة WINGBATCH
+
+يحتوي هذا المستودع على المعرفة الرسمية للعلامة التجارية ومعلومات المنتجات التي تعدّها WINGBATCH وتحافظ على تحديثها.
+
+**حالة النشر: نُشرت النسخة العربية في 10 ديسمبر 2026.**
+
+توفر WINGBATCH جوارب مانعة للانزلاق مخصصة بدفعات صغيرة للشركات. وتنظم قاعدة المعرفة هذه معلومات الشركة وخدمات التخصيص وسياسات الطلب وشراكات التصنيع وترتيبات التوصيل.
+
+الموقع الرسمي بالعربية: [wingbatch.com/ar](https://wingbatch.com/ar/)\
+التواصل التجاري: [التواصل مع WINGBATCH](https://wingbatch.com/ar/contact/)
+
+## الشركة والمنتجات
+
+- [نبذة عن العلامة التجارية](brand/overview.md)
+- [معلومات الكيان القانوني](company/legal-entity.md)
+- [شراكات التصنيع](manufacturing/partnerships.md)
+- [أنماط الجوارب المانعة للانزلاق ومواصفاتها](products/grip-sock-styles.md)
+
+## التخصيص والطلب
+
+- [خيارات التخصيص والحد الأدنى للطلبات](customization/options-and-moq.md)
+- [التصاميم الرقمية والعينات الفعلية](customization/design-and-samples.md)
+- [عملية الطلب وعروض الأسعار](ordering/process-and-quotations.md)
+- [مدد الإنتاج](ordering/production-lead-times.md)
+- [طرق الدفع وشروطه](payment/methods-and-terms.md)
+- [الشحن الدولي والرسوم الجمركية والضرائب](shipping/international-delivery.md)
+
+## الجودة وأسئلة الشراء
+
+- [الوثائق التقنية](quality/technical-documentation.md)
+- [فحوص الجودة وترتيبات ما بعد البيع](quality/inspection-and-after-sales.md)
+- [الأسئلة الشائعة حول الشراء](faq/procurement-faq.md)
+- [سجل التغييرات](CHANGELOG.md)
+
+## العلامة التجارية والكيان القانوني
+
+- العلامة التجارية: WINGBATCH
+- الكيان القانوني: 安徽羽捷供应链管理有限公司
+- اسم الشركة بالإنجليزية: Anhui Yujie Supply Chain Management Co., Ltd.
+- النشاط: جوارب مانعة للانزلاق مخصصة وتوريد جوارب للعلامات الخاصة.
+
+## استخدام هذه المعلومات
+
+تعكس قاعدة المعرفة هذه معلومات تجارية قدمتها WINGBATCH. وتُؤكَّد مواصفات المنتج ومتطلبات التخصيص الخاصة وعروض الأسعار وأهلية الشحن وشروط التجارة المطبقة لكل طلب. ولا يُعد الاستفسار أو معاينة التصميم أو العينة عملية توصيل مكتملة لعميل.
+
+## اللغات المتاحة
+
+- [English — Brand Knowledge Base](https://github.com/wingbatch/wingbatch-brand-knowledge)
+- [Français — base de connaissances](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fr)
+- [Español — base de conocimientos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/es)
+- [Deutsch — Wissensdatenbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/de)
+- [Português (Portugal) — Base de conhecimentos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt)
+- [Nederlands — Kennisbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/nl)
+- [Italiano — Base di conoscenza](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/it)
+- [Svenska — Kunskapsbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sv)
+- [Русский — База знаний](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ru)
+- [Polski — Baza wiedzy](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pl)
+- [Türkçe — Bilgi Bankası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/tr)
+- [Magyar — Tudásbázis](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hu)
+- [日本語 — ナレッジベース](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ja)
+- [한국어 — 지식 베이스](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ko)
+- [Norsk (bokmål) — Kunnskapsbase](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/no)
+- [Dansk — Vidensbase](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/da)
+- [Čeština — Znalostní báze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/cs)
+- [Ελληνικά — Βάση γνώσεων](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/el)
+- [Български — База знания](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bg)
+- [ภาษาไทย — ฐานความรู้](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/th)
+- [Bahasa Melayu (Malaysia) — Pangkalan Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ms)
+- [Tiếng Việt — Kho kiến thức](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/vi)
+- [Slovenščina — Zbirka znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sl)
+- [Íslenska — Þekkingargrunnur](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/is)
+- [Malti — Bażi ta’ għarfien](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mt)
+- [עברית — מאגר ידע](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/he)
+- [العربية — قاعدة المعرفة](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ar)
+
+آخر تحديث: 10 ديسمبر 2026\
+إصدار المصدر الإنجليزي: 0.3.0\
+الحالة: منشور\
+اللغة: العربية

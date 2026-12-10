@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Arabic edition published on 10 December 2026
+
+- Added Arabic translations of the 15 English knowledge documents under `languages/ar/`, including all 15 procurement questions and answers.
+- Linked Arabic documents to the corresponding Arabic official website resources under `/ar/` (ar).
+- Added Arabic directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, Turkish, Hungarian, Japanese, Korean, Norwegian, Danish, Czech, Greek, Bulgarian, Thai, Malay, Vietnamese, Slovenian, Icelandic, Maltese, and Hebrew knowledge indexes.
+
+The Arabic edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Hebrew edition published on 10 December 2026
 
 - Added Hebrew translations of the 15 English knowledge documents under `languages/he/`, including all 15 procurement questions and answers.
