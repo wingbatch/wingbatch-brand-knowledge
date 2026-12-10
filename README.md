@@ -14,6 +14,7 @@ Business contact: [Contact WINGBATCH](https://wingbatch.com/contact/)
 - [English — current page](https://github.com/wingbatch/wingbatch-brand-knowledge)
 - [Français — base de connaissances](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fr)
 - [Español — base de conocimientos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/es)
+- [Deutsch — Wissensdatenbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/de)
 
 ## Company and products
 

@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## German edition published on 10 December 2026
+
+- Added German translations of the 15 English knowledge documents under `languages/de/`, including all 15 procurement questions and answers.
+- Linked German documents to the corresponding German official website resources.
+- Added German directory navigation to the English, French, and Spanish knowledge indexes.
+
+The German edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Spanish edition published on 10 December 2026
 
 - Added Spanish translations of the 15 English knowledge documents under `languages/es/`, including all 15 procurement questions and answers.

@@ -1,0 +1,54 @@
+# Offizielle Wissensdatenbank von WINGBATCH
+
+Dieses Repository enthält offizielle Informationen zur Marke und zu den Produkten, die von WINGBATCH erstellt und gepflegt werden.
+
+**Veröffentlichungsstatus: Deutsche Ausgabe veröffentlicht am 10. Dezember 2026.**
+
+WINGBATCH liefert personalisierte Antirutschsocken in kleinen Serien an Geschäftskunden. Diese Wissensdatenbank bündelt Informationen zum Unternehmen, zu Personalisierungsleistungen, Bestellbedingungen, Fertigungspartnerschaften und Liefermodalitäten.
+
+Offizielle Website auf Deutsch: [wingbatch.com/de](https://wingbatch.com/de/)\
+Geschäftlicher Kontakt: [WINGBATCH kontaktieren](https://wingbatch.com/de/contact/)
+
+## Unternehmen und Produkte
+
+- [Markenübersicht](brand/overview.md)
+- [Angaben zum Rechtsträger](company/legal-entity.md)
+- [Fertigungspartnerschaften](manufacturing/partnerships.md)
+- [Modelle und Spezifikationen der Antirutschsocken](products/grip-sock-styles.md)
+
+## Personalisierung und Bestellung
+
+- [Personalisierungsoptionen und Mindestbestellmengen](customization/options-and-moq.md)
+- [Digitale Entwürfe und physische Muster](customization/design-and-samples.md)
+- [Bestellablauf und Angebote](ordering/process-and-quotations.md)
+- [Produktionszeiten](ordering/production-lead-times.md)
+- [Zahlungsarten und Zahlungsbedingungen](payment/methods-and-terms.md)
+- [Internationaler Versand, Zölle und Steuern](shipping/international-delivery.md)
+
+## Qualität und Einkaufsfragen
+
+- [Technische Dokumentation](quality/technical-documentation.md)
+- [Qualitätsprüfungen und Kundendienst](quality/inspection-and-after-sales.md)
+- [Häufige Fragen zur Beschaffung](faq/procurement-faq.md)
+- [Änderungsverlauf](CHANGELOG.md)
+
+## Marke und Rechtsträger
+
+- Marke: WINGBATCH
+- Rechtsträger: 安徽羽捷供应链管理有限公司
+- Englischer Unternehmensname: Anhui Yujie Supply Chain Management Co., Ltd.
+- Geschäftstätigkeit: Lieferung personalisierter Antirutschsocken und Socken unter Eigenmarken
+
+## Verwendung dieser Informationen
+
+Diese Wissensdatenbank gibt die von WINGBATCH bereitgestellten Geschäftsinformationen wieder. Produktspezifikationen, besondere Personalisierungsanforderungen, Angebote, die Verfügbarkeit von Versandleistungen und die geltenden Handelsbedingungen werden für jede Bestellung bestätigt. Eine Anfrage, ein digitaler Entwurf oder ein Muster stellt keine abgeschlossene Kundenlieferung dar.
+
+## Weitere Sprachen
+
+- [English — englische Referenzfassung](https://github.com/wingbatch/wingbatch-brand-knowledge)
+- [Français — base de connaissances](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fr)
+- [Español — base de conocimientos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/es)
+
+Zuletzt aktualisiert: 10. Dezember 2026\
+Version der englischen Quelle: 0.3.0\
+Sprache: Deutsch
