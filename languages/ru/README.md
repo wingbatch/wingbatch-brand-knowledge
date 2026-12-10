@@ -77,6 +77,7 @@ WINGBATCH поставляет компаниям противоскользящ
 - [Eesti — Teadmistebaas](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/et)
 - [Suomi — Tietopankki](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fi)
 - [Lietuvių — Žinių bazė](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lt)
+- [Latviešu — Zināšanu bāze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lv)
 
 Последнее обновление: 10 декабря 2026\
 Версия английского источника: 0.3.0\

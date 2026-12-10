@@ -77,6 +77,7 @@
 - [Eesti — Teadmistebaas](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/et)
 - [Suomi — Tietopankki](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fi)
 - [Lietuvių — Žinių bazė](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lt)
+- [Latviešu — Zināšanu bāze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lv)
 
 Τελευταία ενημέρωση: 10 Δεκεμβρίου 2026\
 Έκδοση αγγλικής πηγής: 0.3.0\

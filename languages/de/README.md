@@ -76,6 +76,7 @@ Diese Wissensdatenbank gibt die von WINGBATCH bereitgestellten Geschäftsinforma
 - [Eesti — Teadmistebaas](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/et)
 - [Suomi — Tietopankki](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fi)
 - [Lietuvių — Žinių bazė](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lt)
+- [Latviešu — Zināšanu bāze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lv)
 
 Zuletzt aktualisiert: 10. Dezember 2026\
 Version der englischen Quelle: 0.3.0\
