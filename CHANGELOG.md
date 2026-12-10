@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Italian edition published on 10 December 2026
+
+- Added Italian translations of the 15 English knowledge documents under `languages/it/`, including all 15 procurement questions and answers.
+- Linked Italian documents to the corresponding Italian official website resources.
+- Added Italian directory navigation to the English, French, Spanish, German, Portuguese (Portugal), and Dutch knowledge indexes.
+
+The Italian edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Dutch edition published on 10 December 2026
 
 - Added Dutch translations of the 15 English knowledge documents under `languages/nl/`, including all 15 procurement questions and answers.
