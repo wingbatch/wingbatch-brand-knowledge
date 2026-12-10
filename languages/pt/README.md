@@ -49,6 +49,7 @@ Esta base de conhecimentos apresenta informações comerciais fornecidas pela WI
 - [Français — base de connaissances](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/fr)
 - [Español — base de conocimientos](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/es)
 - [Deutsch — Wissensdatenbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/de)
+- [Nederlands — Kennisbank](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/nl)
 
 Última atualização: 10 de dezembro de 2026\
 Versão da fonte em inglês: 0.3.0\
