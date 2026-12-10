@@ -61,6 +61,7 @@ Kunnskapsbasen gjengir forretningsinformasjon levert av WINGBATCH. Produktspesif
 - [한국어 — 지식 베이스](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ko)
 - [Norsk (bokmål) — Kunnskapsbase](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/no)
 - [Dansk — Vidensbase](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/da)
+- [Čeština — Znalostní báze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/cs)
 
 Sist oppdatert: 10. desember 2026\
 Engelsk kildeversjon: 0.3.0\

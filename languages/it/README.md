@@ -60,6 +60,7 @@ Questa base di conoscenza riporta informazioni commerciali fornite da WINGBATCH.
 - [한국어 — 지식 베이스](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ko)
 - [Norsk (bokmål) — Kunnskapsbase](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/no)
 - [Dansk — Vidensbase](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/da)
+- [Čeština — Znalostní báze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/cs)
 
 Ultimo aggiornamento: 10 dicembre 2026\
 Versione della fonte inglese: 0.3.0\

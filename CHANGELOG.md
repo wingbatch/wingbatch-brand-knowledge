@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Czech edition published on 10 December 2026
+
+- Added Czech translations of the 15 English knowledge documents under `languages/cs/`, including all 15 procurement questions and answers.
+- Linked Czech documents to the corresponding Czech official website resources under `/cs/` (cs-CZ).
+- Added Czech directory navigation to the English, French, Spanish, German, Portuguese (Portugal), Dutch, Italian, Swedish, Russian, Polish, Turkish, Hungarian, Japanese, Korean, Norwegian, and Danish knowledge indexes.
+
+The Czech edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Danish edition published on 10 December 2026
 
 - Added Danish translations of the 15 English knowledge documents under `languages/da/`, including all 15 procurement questions and answers.
