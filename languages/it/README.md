@@ -89,6 +89,7 @@ Questa base di conoscenza riporta informazioni commerciali fornite da WINGBATCH.
 - [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
 - [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
 - [O‘zbekcha — Bilimlar bazasi](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uz)
+- [हिंदी — ब्रांड ज्ञानकोश](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hi)
 
 Ultimo aggiornamento: 10 dicembre 2026\
 Versione della fonte inglese: 0.3.0\

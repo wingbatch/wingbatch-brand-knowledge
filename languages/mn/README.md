@@ -90,6 +90,7 @@ WINGBATCH нь бизнесүүдэд бага хэмжээгээр захиал
 - [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
 - [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
 - [O‘zbekcha — Bilimlar bazasi](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uz)
+- [हिंदी — ब्रांड ज्ञानकोश](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hi)
 
 Шинэчилсэн: 2026 оны 12 дугаар сарын 11\
 Англи эхийн хувилбар: 0.3.0\

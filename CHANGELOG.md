@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Hindi edition published on 11 December 2026
+
+- Added Hindi translations of the 15 English knowledge documents under `languages/hi/`, including all 15 procurement questions and answers.
+- Linked Hindi documents to the corresponding Hindi official website resources under `/hi/` (hi-IN).
+- Added Hindi directory navigation to all 45 previously published knowledge indexes, including English and Uzbek.
+
+The Hindi edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Uzbek edition published on 11 December 2026
 
 - Added Uzbek translations of the 15 English knowledge documents under `languages/uz/`, including all 15 procurement questions and answers.

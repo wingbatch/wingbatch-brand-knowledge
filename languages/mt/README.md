@@ -90,6 +90,7 @@ Din il-bażi ta’ għarfien tirrifletti informazzjoni kummerċjali pprovduta mi
 - [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
 - [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
 - [O‘zbekcha — Bilimlar bazasi](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uz)
+- [हिंदी — ब्रांड ज्ञानकोश](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hi)
 
 Aġġornat l-aħħar: 10 ta’ Diċembru 2026\
 Verżjoni tas-sors bl-Ingliż: 0.3.0\
