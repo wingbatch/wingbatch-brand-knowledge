@@ -1,5 +1,10 @@
 # Änderungsverlauf der WINGBATCH-Wissensdatenbank
 
+## 2026-12-11 — Für wen wir arbeiten
+
+Leitfaden zu Zielkundengruppen, Anwendungen, Modellvorschlägen und Personalisierungsleistungen ergänzt. Produktspezifikationen und Bestellbedingungen bleiben unverändert.
+
+
 ## Deutsche Ausgabe veröffentlicht am 10. Dezember 2026
 
 Veröffentlichung der deutschen Übersetzung der 15 Wissensdokumente der englischen Referenzversion 0.3.0.

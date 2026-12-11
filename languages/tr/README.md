@@ -9,6 +9,10 @@ WINGBATCH, işletmelere küçük partiler hâlinde kişiye özel kaydırmaz çor
 Türkçe resmî web sitesi: [wingbatch.com/tr](https://wingbatch.com/tr/)\
 İş iletişimi: [WINGBATCH ile iletişim](https://wingbatch.com/tr/contact/)
 
+## Müşteri Grupları ve İhtiyaçları
+
+- [Kimlere Hizmet Veriyoruz](customers/who-we-serve.md)
+
 ## Şirket ve ürünler
 
 - [Markaya genel bakış](brand/overview.md)
@@ -94,6 +98,6 @@ Bu bilgi bankası, WINGBATCH tarafından sağlanan iş bilgilerini yansıtır. �
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Son güncelleme: 10 Aralık 2026\
+Son güncelleme: 2026-12-11\
 İngilizce kaynak sürümü: 0.3.0\
 Durum: yayımlandı

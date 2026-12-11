@@ -9,6 +9,10 @@ WINGBATCH кәсіпорындарға шағын партиялармен та�
 Қазақ тіліндегі ресми сайт: [wingbatch.com/kk](https://wingbatch.com/kk/)\
 Іскерлік байланыс: [WINGBATCH-пен байланысу](https://wingbatch.com/kk/contact/)
 
+## Клиент топтары мен қажеттіліктері
+
+- [Кімдерге қызмет көрсетеміз](customers/who-we-serve.md)
+
 ## Компания және өнімдер
 
 - [Бренд туралы](brand/overview.md)
@@ -94,7 +98,7 @@ WINGBATCH кәсіпорындарға шағын партиялармен та�
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Жаңартылған күні: 2026 жылғы 11 желтоқсан\
+Жаңартылған күні: 2026-12-11\
 Ағылшын тіліндегі дереккөз нұсқасы: 0.3.0\
 Күйі: жарияланған\
 Тілі: қазақша

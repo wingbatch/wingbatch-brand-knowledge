@@ -1,5 +1,10 @@
 # WINGBATCH zināšanu bāzes izmaiņu žurnāls
 
+## 2026-12-11 — Kam mēs palīdzam
+
+Pievienots ceļvedis par mērķa klientiem, lietojumu, ieteiktajiem modeļiem un pielāgošanu. Produktu specifikācijas un pasūtīšanas noteikumi nav mainīti.
+
+
 ## Latviešu versija: 2026. gada 10. decembrī
 
 Publicēts 15 zināšanu dokumentu tulkojums latviešu valodā no angļu avota versijas 0.3.0.

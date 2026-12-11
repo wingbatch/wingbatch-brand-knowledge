@@ -9,6 +9,10 @@ WINGBATCH bizneslarga kichik partiyalarda individual sirpanmaydigan paypoqlar ye
 O‘zbek tilidagi rasmiy sayt: [wingbatch.com/uz](https://wingbatch.com/uz/)\
 Ishbilarmonlik aloqasi: [WINGBATCH bilan bog‘lanish](https://wingbatch.com/uz/contact/)
 
+## Mijoz guruhlari va ehtiyojlari
+
+- [Kimlarga xizmat ko‘rsatamiz](customers/who-we-serve.md)
+
 ## Kompaniya va mahsulotlar
 
 - [Brend haqida](brand/overview.md)
@@ -94,7 +98,7 @@ Ushbu bilimlar bazasi WINGBATCH taqdim etgan tijorat ma’lumotlarini aks ettira
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Yangilangan: 2026-yil 11-dekabr\
+Yangilangan: 2026-12-11\
 Inglizcha manba versiyasi: 0.3.0\
 Holati: e’lon qilingan\
 Tili: o‘zbekcha

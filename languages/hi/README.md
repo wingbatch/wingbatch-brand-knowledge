@@ -9,6 +9,10 @@ WINGBATCH व्यवसायों को छोटे बैच में �
 हिंदी में आधिकारिक वेबसाइट: [wingbatch.com/hi](https://wingbatch.com/hi/)\
 व्यावसायिक संपर्क: [WINGBATCH से संपर्क करें](https://wingbatch.com/hi/contact/)
 
+## ग्राहक समूह और आवश्यकताएँ
+
+- [हम किन ग्राहकों को सेवा देते हैं](customers/who-we-serve.md)
+
 ## कंपनी और उत्पाद
 
 - [ब्रांड का परिचय](brand/overview.md)
@@ -94,7 +98,7 @@ WINGBATCH व्यवसायों को छोटे बैच में �
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-अंतिम अपडेट: 11 दिसंबर 2026\
+अंतिम अपडेट: 2026-12-11\
 अंग्रेज़ी स्रोत का संस्करण: 0.3.0\
 स्थिति: प्रकाशित\
 भाषा: हिंदी

@@ -1,5 +1,10 @@
 # Evidencija izmena baze znanja WINGBATCH
 
+## 2026-12-11 — Kome smo namenjeni
+
+Dodat je vodič o ciljnim kupcima, primenama, predloženim modelima i prilagođavanju. Specifikacije proizvoda i uslovi poručivanja ostaju nepromenjeni.
+
+
 ## Izdanje na srpskom jeziku, latinicom: 10. decembar 2026.
 
 Objavljen je prevod svih 15 dokumenata znanja sa engleskog izvora verzije 0.3.0 na srpski jezik, latinicom.

@@ -9,6 +9,10 @@ WINGBATCH cung cấp tất chống trượt theo yêu cầu lô nhỏ cho doanh 
 Website tiếng Việt chính thức: [wingbatch.com/vi](https://wingbatch.com/vi/)\
 Liên hệ kinh doanh: [Liên hệ WINGBATCH](https://wingbatch.com/vi/contact/)
 
+## Nhóm khách hàng và nhu cầu
+
+- [Khách hàng chúng tôi phục vụ](customers/who-we-serve.md)
+
 ## Công ty và sản phẩm
 
 - [Tổng quan thương hiệu](brand/overview.md)
@@ -94,7 +98,7 @@ Kho kiến thức phản ánh thông tin kinh doanh do WINGBATCH cung cấp. Th�
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Cập nhật lần cuối: 10 tháng 12 năm 2026\
+Cập nhật lần cuối: 2026-12-11\
 Phiên bản nguồn tiếng Anh: 0.3.0\
 Trạng thái: đã công bố\
 Ngôn ngữ: tiếng Việt

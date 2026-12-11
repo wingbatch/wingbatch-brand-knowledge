@@ -9,6 +9,10 @@ WINGBATCHは、事業者向けにオリジナル滑り止めソックスを小�
 日本語公式サイト：[wingbatch.com/ja](https://wingbatch.com/ja/)\
 業務上の連絡：[WINGBATCHへのお問い合わせ](https://wingbatch.com/ja/contact/)
 
+## お客様の種類とニーズ
+
+- [対象となるお客様](customers/who-we-serve.md)
+
 ## 会社と製品
 
 - [ブランド概要](brand/overview.md)
@@ -94,6 +98,6 @@ WINGBATCHは、事業者向けにオリジナル滑り止めソックスを小�
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-最終更新：2026年12月10日\
+最終更新： 2026-12-11\
 英語原文のバージョン：0.3.0\
 公開状況：公開済み

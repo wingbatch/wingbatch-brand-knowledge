@@ -1,5 +1,10 @@
 # Breytingaskrá þekkingargrunns WINGBATCH
 
+## 2026-12-11 — Fyrir hverja við störfum
+
+Bætt við leiðbeiningum um markhópa, notkun, snið og sérsniðna þjónustu. Vörulýsingar og pöntunarskilmálar eru óbreyttir.
+
+
 ## Íslensk útgáfa: 10. desember 2026
 
 Birt er íslensk þýðing á 15 þekkingarskjölum úr ensku frumútgáfunni 0.3.0.

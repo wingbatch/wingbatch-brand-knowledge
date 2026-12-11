@@ -9,6 +9,10 @@ WINGBATCH liefert personalisierte Antirutschsocken in kleinen Serien an Geschäf
 Offizielle Website auf Deutsch: [wingbatch.com/de](https://wingbatch.com/de/)\
 Geschäftlicher Kontakt: [WINGBATCH kontaktieren](https://wingbatch.com/de/contact/)
 
+## Kundengruppen und Bedürfnisse
+
+- [Für wen wir arbeiten](customers/who-we-serve.md)
+
 ## Unternehmen und Produkte
 
 - [Markenübersicht](brand/overview.md)
@@ -93,6 +97,6 @@ Diese Wissensdatenbank gibt die von WINGBATCH bereitgestellten Geschäftsinforma
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Zuletzt aktualisiert: 10. Dezember 2026\
+Zuletzt aktualisiert: 2026-12-11\
 Version der englischen Quelle: 0.3.0\
 Sprache: Deutsch

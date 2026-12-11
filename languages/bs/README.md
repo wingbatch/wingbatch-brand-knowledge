@@ -9,6 +9,10 @@ WINGBATCH isporučuje preduzećima prilagođene protuklizne čarape u malim seri
 Zvanična web stranica na bosanskom jeziku: [wingbatch.com/bs](https://wingbatch.com/bs/)\
 Poslovni kontakt: [Kontaktirajte WINGBATCH](https://wingbatch.com/bs/contact/)
 
+## Grupe kupaca i potrebe
+
+- [Kome smo namijenjeni](customers/who-we-serve.md)
+
 ## Kompanija i proizvodi
 
 - [Pregled brenda](brand/overview.md)
@@ -94,7 +98,7 @@ Ova baza znanja odražava poslovne informacije koje je dostavio WINGBATCH. Speci
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Ažurirano: 11. decembar 2026.\
+Ažurirano: 2026-12-11\
 Verzija engleskog izvora: 0.3.0\
 Status: objavljeno\
 Jezik: bosanski

@@ -1,5 +1,10 @@
 # Historial de actualizaciones de la base de conocimientos WINGBATCH
 
+## 2026-12-11 — A quién atendemos
+
+Se ha añadido una guía de clientes objetivo, usos, modelos sugeridos y servicios de personalización. Las especificaciones y condiciones de pedido no cambian.
+
+
 ## Edición en español publicada el 10 de diciembre de 2026
 
 Publicación de la traducción al español de los 15 documentos de la versión de referencia en inglés 0.3.0.

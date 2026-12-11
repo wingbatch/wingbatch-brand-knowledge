@@ -9,6 +9,10 @@ WINGBATCH bizneslərə kiçik partiyalarla fərdi sürüşməyən corablar təch
 Azərbaycan dilində rəsmi sayt: [wingbatch.com/az](https://wingbatch.com/az/)\
 İşgüzar əlaqə: [WINGBATCH ilə əlaqə](https://wingbatch.com/az/contact/)
 
+## Müştəri qrupları və ehtiyacları
+
+- [Kimlərə xidmət göstəririk](customers/who-we-serve.md)
+
 ## Şirkət və məhsullar
 
 - [Brendə ümumi baxış](brand/overview.md)
@@ -94,7 +98,7 @@ Bu bilik bazası WINGBATCH tərəfindən təqdim edilən kommersiya məlumatlar�
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Yenilənib: 11 dekabr 2026\
+Yenilənib: 2026-12-11\
 İngilis mənbəyinin versiyası: 0.3.0\
 Status: dərc edilib\
 Dil: Azərbaycan dili

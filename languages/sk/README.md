@@ -9,6 +9,10 @@ WINGBATCH dodáva firmám protišmykové ponožky na zákazku v malých sériác
 Oficiálny web v slovenčine: [wingbatch.com/sk](https://wingbatch.com/sk/)\
 Obchodný kontakt: [Kontaktovať WINGBATCH](https://wingbatch.com/sk/contact/)
 
+## Skupiny zákazníkov a potreby
+
+- [Komu dodávame](customers/who-we-serve.md)
+
 ## Spoločnosť a výrobky
 
 - [Prehľad značky](brand/overview.md)
@@ -94,7 +98,7 @@ Táto databáza znalostí odráža obchodné informácie poskytnuté spoločnos�
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Aktualizované: 11. decembra 2026\
+Aktualizované: 2026-12-11\
 Verzia anglického zdroja: 0.3.0\
 Stav: zverejnené\
 Jazyk: slovenčina

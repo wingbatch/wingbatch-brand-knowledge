@@ -9,6 +9,10 @@ WINGBATCH fournit aux professionnels des chaussettes antidérapantes personnalis
 Site officiel en français : [wingbatch.com/fr](https://wingbatch.com/fr/)\
 Contact commercial : [Contacter WINGBATCH](https://wingbatch.com/fr/contact/)
 
+## Catégories de clients et besoins
+
+- [À qui nous nous adressons](customers/who-we-serve.md)
+
 ## Entreprise et produits
 
 - [Présentation de la marque](brand/overview.md)
@@ -93,6 +97,6 @@ Cette base de connaissances reprend les informations commerciales fournies par W
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Dernière mise à jour : 9 décembre 2026\
+Dernière mise à jour : 2026-12-11\
 Version de la source anglaise : 0.3.0\
 Langue : français

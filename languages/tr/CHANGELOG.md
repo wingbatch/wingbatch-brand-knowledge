@@ -1,5 +1,10 @@
 # WINGBATCH Bilgi Bankası Değişiklik Günlüğü
 
+## 2026-12-11 — Kimlere Hizmet Veriyoruz
+
+Hedef müşteri grupları, kullanım alanları, model önerileri ve kişiselleştirme desteği rehberi eklendi. Ürün özellikleri ve sipariş koşulları değişmedi.
+
+
 ## Türkçe sürüm 10 Aralık 2026 tarihinde yayımlandı
 
 İngilizce kaynak sürümü 0.3.0 kapsamındaki 15 bilgi belgesinin Türkçe çevirisi yayımlandı.

@@ -9,6 +9,10 @@ WINGBATCH dobavlja protizdrsne nogavice po meri v majhnih serijah za podjetja. T
 Uradna slovenska spletna stran: [wingbatch.com/sl](https://wingbatch.com/sl/)\
 Poslovni kontakt: [Kontakt WINGBATCH](https://wingbatch.com/sl/contact/)
 
+## Skupine strank in potrebe
+
+- [Komu smo namenjeni](customers/who-we-serve.md)
+
 ## Podjetje in izdelki
 
 - [Predstavitev blagovne znamke](brand/overview.md)
@@ -94,7 +98,7 @@ Ta zbirka znanja odraža poslovne informacije, ki jih je posredoval WINGBATCH. S
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Nazadnje posodobljeno: 10. december 2026\
+Nazadnje posodobljeno: 2026-12-11\
 Različica angleškega vira: 0.3.0\
 Stanje: objavljeno\
 Jezik: slovenščina

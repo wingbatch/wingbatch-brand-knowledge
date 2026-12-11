@@ -9,6 +9,10 @@
 وب‌سایت رسمی فارسی: [wingbatch.com/fa](https://wingbatch.com/fa/)\
 تماس تجاری: [تماس با WINGBATCH](https://wingbatch.com/fa/contact/)
 
+## گروه‌های مشتری و نیازها
+
+- [به چه گروه‌هایی خدمات می‌دهیم](customers/who-we-serve.md)
+
 ## شرکت و محصولات
 
 - [معرفی برند](brand/overview.md)
@@ -94,7 +98,7 @@
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-تاریخ به‌روزرسانی: 10 دسامبر 2026 میلادی\
+تاریخ به‌روزرسانی: 2026-12-11\
 نسخه منبع انگلیسی: 0.3.0\
 وضعیت: منتشرشده\
 زبان: فارسی

@@ -9,6 +9,10 @@ WINGBATCH piegādā uzņēmumiem pielāgotas pretslīdes zeķes mazās partijās
 Oficiālā vietne latviešu valodā: [wingbatch.com/lv](https://wingbatch.com/lv/)\
 Darījumu kontakti: [Sazinieties ar WINGBATCH](https://wingbatch.com/lv/contact/)
 
+## Klientu grupas un vajadzības
+
+- [Kam mēs palīdzam](customers/who-we-serve.md)
+
 ## Uzņēmums un produkti
 
 - [Zīmola pārskats](brand/overview.md)
@@ -94,7 +98,7 @@ Darījumu kontakti: [Sazinieties ar WINGBATCH](https://wingbatch.com/lv/contact/
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Atjaunināts: 2026. gada 10. decembrī\
+Atjaunināts: 2026-12-11\
 Angļu avota versija: 0.3.0\
 Statuss: publicēts\
 Valoda: latviešu

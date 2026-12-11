@@ -1,5 +1,10 @@
 # Historique de la base de connaissances WINGBATCH
 
+## 2026-12-11 — À qui nous nous adressons
+
+Ajout d’un guide des clientèles visées, usages, modèles suggérés et services de personnalisation. Les caractéristiques des produits et conditions de commande restent inchangées.
+
+
 ## Édition française publiée le 9 décembre 2026
 
 Publication de la traduction française des 15 documents de la version anglaise de référence 0.3.0.

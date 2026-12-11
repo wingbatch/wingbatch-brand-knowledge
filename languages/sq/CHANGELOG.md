@@ -1,5 +1,10 @@
 # Historiku i ndryshimeve të bazës së njohurive WINGBATCH
 
+## 2026-12-11 — Kujt i shërbejmë
+
+U shtua udhëzuesi për klientët e synuar, përdorimet, modelet e sugjeruara dhe personalizimin. Specifikimet dhe kushtet e porosisë mbeten të pandryshuara.
+
+
 ## Botimi në shqip: 11 dhjetor 2026
 
 U publikua përkthimi në shqip i të 15 dokumenteve të njohurive nga burimi në anglisht, versioni 0.3.0.

@@ -9,6 +9,10 @@ WINGBATCH leverer kundetilpassede skridsikre sokker i små serier til virksomhed
 Officiel dansk hjemmeside: [wingbatch.com/da](https://wingbatch.com/da/)\
 Forretningskontakt: [Kontakt WINGBATCH](https://wingbatch.com/da/contact/)
 
+## Kundegrupper og behov
+
+- [Hvem vi hjælper](customers/who-we-serve.md)
+
 ## Virksomhed og produkter
 
 - [Om brandet](brand/overview.md)
@@ -94,7 +98,7 @@ Denne vidensbase gengiver forretningsoplysninger leveret af WINGBATCH. Produktsp
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Senest opdateret: 10. december 2026\
+Senest opdateret: 2026-12-11\
 Engelsk kildeversion: 0.3.0\
 Status: udgivet\
 Sprog: dansk

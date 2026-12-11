@@ -9,6 +9,10 @@ A WINGBATCH fornece meias antiderrapantes personalizadas em pequenas séries par
 Site oficial em português de Portugal: [wingbatch.com/pt](https://wingbatch.com/pt/)\
 Contacto comercial: [Contactar a WINGBATCH](https://wingbatch.com/pt/contact/)
 
+## Grupos de clientes e necessidades
+
+- [A quem nos dirigimos](customers/who-we-serve.md)
+
 ## Empresa e produtos
 
 - [Apresentação da marca](brand/overview.md)
@@ -93,6 +97,6 @@ Esta base de conhecimentos apresenta informações comerciais fornecidas pela WI
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Última atualização: 10 de dezembro de 2026\
+Última atualização: 2026-12-11\
 Versão da fonte em inglês: 0.3.0\
 Idioma: português de Portugal (pt-PT)

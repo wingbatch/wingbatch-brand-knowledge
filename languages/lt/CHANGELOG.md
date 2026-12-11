@@ -1,5 +1,10 @@
 # WINGBATCH žinių bazės pakeitimų žurnalas
 
+## 2026-12-11 — Kam teikiame paslaugas
+
+Pridėtas tikslinių klientų, paskirčių, siūlomų modelių ir individualizavimo vadovas. Gaminių specifikacijos ir užsakymo sąlygos nepakito.
+
+
 ## Lietuviška versija: 2026 m. gruodžio 10 d.
 
 Paskelbtas 15 žinių dokumentų vertimas į lietuvių kalbą iš angliško šaltinio versijos 0.3.0.

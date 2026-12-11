@@ -1,5 +1,10 @@
 # Dnevnik promjena baze znanja WINGBATCH
 
+## 2026-12-11 — Kome smo namijenjeni
+
+Dodan je vodič o ciljanim kupcima, primjenama, predloženim modelima i prilagodbi. Specifikacije proizvoda i uvjeti narudžbe ostaju nepromijenjeni.
+
+
 ## Hrvatsko izdanje: 10. prosinca 2026.
 
 Objavljen je hrvatski prijevod 15 dokumenata znanja iz engleske izvorne verzije 0.3.0.

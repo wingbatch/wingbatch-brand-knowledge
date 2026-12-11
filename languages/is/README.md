@@ -9,6 +9,10 @@ WINGBATCH útvegar sérsniðna gripsokka í litlum lotum fyrir fyrirtæki. Þess
 Opinber íslenskur vefur: [wingbatch.com/is](https://wingbatch.com/is/)\
 Viðskiptasamskipti: [Hafa samband við WINGBATCH](https://wingbatch.com/is/contact/)
 
+## Viðskiptavinahópar og þarfir
+
+- [Fyrir hverja við störfum](customers/who-we-serve.md)
+
 ## Fyrirtæki og vörur
 
 - [Um vörumerkið](brand/overview.md)
@@ -94,7 +98,7 @@ Viðskiptasamskipti: [Hafa samband við WINGBATCH](https://wingbatch.com/is/cont
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Síðast uppfært: 10. desember 2026\
+Síðast uppfært: 2026-12-11\
 Útgáfa ensks frumtexta: 0.3.0\
 Staða: birt\
 Tungumál: íslenska

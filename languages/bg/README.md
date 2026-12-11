@@ -9,6 +9,10 @@ WINGBATCH доставя на бизнес клиенти противоплъз
 Официален български сайт: [wingbatch.com/bg](https://wingbatch.com/bg/)\
 Бизнес контакт: [Контакт с WINGBATCH](https://wingbatch.com/bg/contact/)
 
+## Клиентски групи и нужди
+
+- [За кого работим](customers/who-we-serve.md)
+
 ## Компания и продукти
 
 - [Представяне на марката](brand/overview.md)
@@ -94,7 +98,7 @@ WINGBATCH доставя на бизнес клиенти противоплъз
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Последна актуализация: 10 декември 2026 г.\
+Последна актуализация: 2026-12-11\
 Версия на английския източник: 0.3.0\
 Статус: публикувано\
 Език: български

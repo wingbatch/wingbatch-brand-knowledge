@@ -9,6 +9,10 @@ WINGBATCH dodává podnikům protiskluzové ponožky na míru v malých sériíc
 Oficiální český web: [wingbatch.com/cs](https://wingbatch.com/cs/)\
 Obchodní kontakt: [Kontaktovat WINGBATCH](https://wingbatch.com/cs/contact/)
 
+## Skupiny zákazníků a potřeby
+
+- [Komu dodáváme](customers/who-we-serve.md)
+
 ## Společnost a výrobky
 
 - [Představení značky](brand/overview.md)
@@ -94,7 +98,7 @@ Tato znalostní báze odráží obchodní informace poskytnuté WINGBATCH. Speci
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Naposledy aktualizováno: 10. prosince 2026\
+Naposledy aktualizováno: 2026-12-11\
 Verze anglického zdroje: 0.3.0\
 Stav: zveřejněno\
 Jazyk: čeština

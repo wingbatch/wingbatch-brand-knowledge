@@ -9,6 +9,10 @@ WINGBATCH furnizează companiilor șosete antiderapante personalizate în loturi
 Site oficial în română: [wingbatch.com/ro](https://wingbatch.com/ro/)\
 Contact comercial: [Contactați WINGBATCH](https://wingbatch.com/ro/contact/)
 
+## Grupuri de clienți și nevoi
+
+- [Cui ne adresăm](customers/who-we-serve.md)
+
 ## Companie și produse
 
 - [Prezentarea brandului](brand/overview.md)
@@ -94,7 +98,7 @@ Această bază de cunoștințe reflectă informațiile comerciale furnizate de W
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Ultima actualizare: 10 decembrie 2026\
+Ultima actualizare: 2026-12-11\
 Versiunea sursei în engleză: 0.3.0\
 Stare: publicat\
 Limbă: română

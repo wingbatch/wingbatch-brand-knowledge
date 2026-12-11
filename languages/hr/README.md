@@ -9,6 +9,10 @@ WINGBATCH dobavlja protuklizne čarape po narudžbi u malim serijama za tvrtke. 
 Službena hrvatska web-stranica: [wingbatch.com/hr](https://wingbatch.com/hr/)\
 Poslovni kontakt: [Kontakt WINGBATCH](https://wingbatch.com/hr/contact/)
 
+## Skupine kupaca i potrebe
+
+- [Kome smo namijenjeni](customers/who-we-serve.md)
+
 ## Tvrtka i proizvodi
 
 - [Predstavljanje brenda](brand/overview.md)
@@ -94,7 +98,7 @@ Ova baza znanja odražava poslovne informacije koje dostavlja WINGBATCH. Specifi
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Ažurirano: 10. prosinca 2026.\
+Ažurirano: 2026-12-11\
 Verzija engleskog izvora: 0.3.0\
 Status: objavljeno\
 Jezik: hrvatski

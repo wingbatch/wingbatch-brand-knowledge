@@ -1,5 +1,10 @@
 # WINGBATCHin tietopankin muutosloki
 
+## 2026-12-11 — Kenelle tarjoamme palveluja
+
+Lisätty opas kohdeasiakkaista, käyttötavoista, malliehdotuksista ja räätälöinnistä. Tuotetiedot ja tilausehdot pysyvät ennallaan.
+
+
 ## Suomenkielinen versio: 10. joulukuuta 2026
 
 Julkaistiin 15 tietoasiakirjan suomenkielinen käännös englanninkielisen lähteen versiosta 0.3.0.

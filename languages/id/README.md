@@ -9,6 +9,10 @@ WINGBATCH memasok kaus kaki antiselip kustom dalam jumlah kecil untuk bisnis. Ba
 Situs resmi berbahasa Indonesia: [wingbatch.com/id](https://wingbatch.com/id/)\
 Kontak bisnis: [Hubungi WINGBATCH](https://wingbatch.com/id/contact/)
 
+## Kelompok Pelanggan dan Kebutuhan
+
+- [Pelanggan yang Kami Layani](customers/who-we-serve.md)
+
 ## Perusahaan dan produk
 
 - [Gambaran umum merek](brand/overview.md)
@@ -94,7 +98,7 @@ Basis pengetahuan ini mencerminkan informasi komersial yang diberikan WINGBATCH.
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Diperbarui: 11 Desember 2026\
+Diperbarui: 2026-12-11\
 Versi sumber bahasa Inggris: 0.3.0\
 Status: dipublikasikan\
 Bahasa: Indonesia

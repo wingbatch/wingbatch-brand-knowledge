@@ -9,6 +9,10 @@
 Επίσημος ελληνικός ιστότοπος: [wingbatch.com/el](https://wingbatch.com/el/)\
 Επαγγελματική επικοινωνία: [Επικοινωνία με τη WINGBATCH](https://wingbatch.com/el/contact/)
 
+## Ομάδες πελατών και ανάγκες
+
+- [Σε ποιους απευθυνόμαστε](customers/who-we-serve.md)
+
 ## Εταιρεία και προϊόντα
 
 - [Παρουσίαση μάρκας](brand/overview.md)
@@ -94,7 +98,7 @@
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Τελευταία ενημέρωση: 10 Δεκεμβρίου 2026\
+Τελευταία ενημέρωση: 2026-12-11\
 Έκδοση αγγλικής πηγής: 0.3.0\
 Κατάσταση: δημοσιευμένο\
 Γλώσσα: ελληνικά

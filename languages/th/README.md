@@ -9,6 +9,10 @@ WINGBATCH จัดหาถุงเท้ากันลื่นสั่ง�
 เว็บไซต์ทางการภาษาไทย: [wingbatch.com/th](https://wingbatch.com/th/)\
 ติดต่อธุรกิจ: [ติดต่อ WINGBATCH](https://wingbatch.com/th/contact/)
 
+## กลุ่มลูกค้าและความต้องการ
+
+- [กลุ่มลูกค้าที่เราให้บริการ](customers/who-we-serve.md)
+
 ## บริษัทและผลิตภัณฑ์
 
 - [ภาพรวมแบรนด์](brand/overview.md)
@@ -94,7 +98,7 @@ WINGBATCH จัดหาถุงเท้ากันลื่นสั่ง�
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-อัปเดตล่าสุด: 10 ธันวาคม ค.ศ. 2026\
+อัปเดตล่าสุด: 2026-12-11\
 เวอร์ชันต้นฉบับภาษาอังกฤษ: 0.3.0\
 สถานะ: เผยแพร่แล้ว\
 ภาษา: ไทย

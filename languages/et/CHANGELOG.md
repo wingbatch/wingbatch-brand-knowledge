@@ -1,5 +1,10 @@
 # WINGBATCHi teadmistebaasi muudatuste logi
 
+## 2026-12-11 — Kellele me teenust pakume
+
+Lisatud on sihtklientide, kasutuste, mudelisoovituste ja kohandamisteenuste juhend. Tootespetsifikatsioonid ja tellimistingimused ei muutu.
+
+
 ## Eestikeelne väljaanne: 10. detsember 2026
 
 Avaldati 15 teadmisedokumendi eestikeelne tõlge ingliskeelse allika versioonist 0.3.0.

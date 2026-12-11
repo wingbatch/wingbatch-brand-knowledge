@@ -9,6 +9,10 @@
 אתר רשמי בעברית: [wingbatch.com/he](https://wingbatch.com/he/)\
 קשר עסקי: [יצירת קשר עם WINGBATCH](https://wingbatch.com/he/contact/)
 
+## קבוצות לקוחות וצרכים
+
+- [למי אנחנו נותנים שירות](customers/who-we-serve.md)
+
 ## החברה והמוצרים
 
 - [סקירת המותג](brand/overview.md)
@@ -94,7 +98,7 @@
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-עודכן לאחרונה: 10 בדצמבר 2026\
+עודכן לאחרונה: 2026-12-11\
 גרסת המקור באנגלית: 0.3.0\
 מצב: פורסם\
 שפה: עברית

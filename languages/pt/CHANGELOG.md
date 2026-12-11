@@ -1,5 +1,10 @@
 # Histórico de atualizações da base de conhecimentos WINGBATCH
 
+## 2026-12-11 — A quem nos dirigimos
+
+Adicionado um guia de clientes-alvo, utilizações, modelos sugeridos e apoio à personalização. As especificações e condições de encomenda mantêm-se.
+
+
 ## Edição em português de Portugal publicada em 10 de dezembro de 2026
 
 Publicação da tradução para português de Portugal dos 15 documentos da versão de referência em inglês 0.3.0.

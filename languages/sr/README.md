@@ -9,6 +9,10 @@ WINGBATCH isporučuje preduzećima prilagođene protivklizne čarape u malim ser
 Zvanični sajt na srpskom jeziku: [wingbatch.com/sr](https://wingbatch.com/sr/)\
 Poslovni kontakt: [Kontaktirajte WINGBATCH](https://wingbatch.com/sr/contact/)
 
+## Grupe kupaca i potrebe
+
+- [Kome smo namenjeni](customers/who-we-serve.md)
+
 ## Preduzeće i proizvodi
 
 - [Pregled brenda](brand/overview.md)
@@ -94,7 +98,7 @@ Ova baza znanja odražava poslovne informacije koje je dostavio WINGBATCH. Speci
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Ažurirano: 10. decembar 2026.\
+Ažurirano: 2026-12-11\
 Verzija engleskog izvora: 0.3.0\
 Status: objavljeno\
 Jezik: srpski (latinica)

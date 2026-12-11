@@ -9,6 +9,10 @@ WINGBATCH поставляет компаниям противоскользящ
 Официальный сайт на русском языке: [wingbatch.com/ru](https://wingbatch.com/ru/)\
 Деловые контакты: [Связаться с WINGBATCH](https://wingbatch.com/ru/contact/)
 
+## Группы клиентов и потребности
+
+- [Для кого мы работаем](customers/who-we-serve.md)
+
 ## Компания и продукция
 
 - [Обзор бренда](brand/overview.md)
@@ -94,6 +98,6 @@ WINGBATCH поставляет компаниям противоскользящ
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Последнее обновление: 10 декабря 2026\
+Последнее обновление: 2026-12-11\
 Версия английского источника: 0.3.0\
 Статус: опубликовано

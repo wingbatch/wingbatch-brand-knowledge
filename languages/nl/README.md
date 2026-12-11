@@ -9,6 +9,10 @@ WINGBATCH levert gepersonaliseerde antislipsokken in kleine series aan bedrijven
 Officiële Nederlandstalige website: [wingbatch.com/nl](https://wingbatch.com/nl/)\
 Zakelijk contact: [Contact opnemen met WINGBATCH](https://wingbatch.com/nl/contact/)
 
+## Klantgroepen en behoeften
+
+- [Voor wie wij werken](customers/who-we-serve.md)
+
 ## Bedrijf en producten
 
 - [Merkoverzicht](brand/overview.md)
@@ -93,6 +97,6 @@ Deze kennisbank geeft zakelijke informatie weer die door WINGBATCH is verstrekt.
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Laatst bijgewerkt: 10 december 2026\
+Laatst bijgewerkt: 2026-12-11\
 Versie van de Engelse bron: 0.3.0\
 Taal: Nederlands

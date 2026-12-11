@@ -9,6 +9,10 @@ WINGBATCH membekalkan stokin antigelincir tempahan khas dalam kelompok kecil kep
 Laman rasmi Bahasa Melayu: [wingbatch.com/ms](https://wingbatch.com/ms/)\
 Hubungan perniagaan: [Hubungi WINGBATCH](https://wingbatch.com/ms/contact/)
 
+## Kumpulan Pelanggan dan Keperluan
+
+- [Pelanggan yang Kami Layani](customers/who-we-serve.md)
+
 ## Syarikat dan produk
 
 - [Gambaran keseluruhan jenama](brand/overview.md)
@@ -94,7 +98,7 @@ Pangkalan pengetahuan ini mencerminkan maklumat perniagaan yang diberikan oleh W
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Dikemas kini: 10 Disember 2026\
+Dikemas kini: 2026-12-11\
 Versi sumber bahasa Inggeris: 0.3.0\
 Status: diterbitkan\
 Bahasa: Bahasa Melayu (Malaysia)

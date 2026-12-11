@@ -9,6 +9,10 @@ WINGBATCH furnizon biznese me çorape të personalizuara kundër rrëshqitjes n�
 Faqja zyrtare në shqip: [wingbatch.com/sq](https://wingbatch.com/sq/)\
 Kontakt biznesi: [Kontaktoni WINGBATCH](https://wingbatch.com/sq/contact/)
 
+## Grupet e klientëve dhe nevojat
+
+- [Kujt i shërbejmë](customers/who-we-serve.md)
+
 ## Kompania dhe produktet
 
 - [Përmbledhje e markës](brand/overview.md)
@@ -94,7 +98,7 @@ Kjo bazë njohurish pasqyron informacionin tregtar të ofruar nga WINGBATCH. Spe
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Përditësuar: 11 dhjetor 2026\
+Përditësuar: 2026-12-11\
 Versioni i burimit në anglisht: 0.3.0\
 Statusi: publikuar\
 Gjuha: shqip

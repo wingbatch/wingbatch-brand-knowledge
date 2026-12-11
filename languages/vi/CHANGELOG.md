@@ -1,5 +1,10 @@
 # Lịch sử thay đổi kho kiến thức WINGBATCH
 
+## 2026-12-11 — Khách hàng chúng tôi phục vụ
+
+Đã thêm hướng dẫn về nhóm khách hàng mục tiêu, cách sử dụng, gợi ý kiểu dáng và hỗ trợ tùy chỉnh. Thông số và điều kiện đặt hàng không thay đổi.
+
+
 ## Bản tiếng Việt: 10 tháng 12 năm 2026
 
 Công bố bản dịch tiếng Việt của 15 tài liệu kiến thức từ phiên bản nguồn tiếng Anh 0.3.0.

@@ -1,5 +1,10 @@
 # A WINGBATCH tudásbázis változásnaplója
 
+## 2026-12-11 — Kiknek kínáljuk szolgáltatásainkat
+
+Útmutató került be a célügyfelekről, felhasználásokról, fazonjavaslatokról és egyedi kialakításról. A termékspecifikációk és rendelési feltételek változatlanok.
+
+
 ## A magyar változat közzététele: 2026. december 10.
 
 Megjelent az angol 0.3.0 forrásverzió 15 tudásdokumentumának magyar fordítása.

@@ -1,5 +1,10 @@
 # WINGBATCH bilik bazasının dəyişikliklər jurnalı
 
+## 2026-12-11 — Kimlərə xidmət göstəririk
+
+Hədəf müştərilər, istifadə, model təklifləri və fərdiləşdirmə dəstəyi üzrə bələdçi əlavə edildi. Məhsul xüsusiyyətləri və sifariş şərtləri dəyişməyib.
+
+
 ## Azərbaycan dilində nəşr: 11 dekabr 2026
 
 İngilis mənbəyinin 0.3.0 versiyasındakı bütün 15 bilik sənədinin Azərbaycan dilinə tərcüməsi dərc edilib.

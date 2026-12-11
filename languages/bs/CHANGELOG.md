@@ -1,5 +1,10 @@
 # Evidencija izmjena baze znanja WINGBATCH
 
+## 2026-12-11 — Kome smo namijenjeni
+
+Dodan je vodič o ciljnim kupcima, primjenama, predloženim modelima i prilagođavanju. Specifikacije i uslovi naručivanja ostaju nepromijenjeni.
+
+
 ## Izdanje na bosanskom jeziku: 11. decembar 2026.
 
 Objavljen je prijevod svih 15 dokumenata znanja s engleskog izvora verzije 0.3.0 na bosanski jezik.

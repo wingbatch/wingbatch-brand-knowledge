@@ -9,6 +9,10 @@ WINGBATCH-ը ձեռնարկություններին մատակարարում է 
 Պաշտոնական կայք հայերեն՝ [wingbatch.com/hy](https://wingbatch.com/hy/)\
 Գործարար կապ՝ [Կապվել WINGBATCH-ի հետ](https://wingbatch.com/hy/contact/)
 
+## Հաճախորդների խմբեր և կարիքներ
+
+- [Ում ենք սպասարկում](customers/who-we-serve.md)
+
 ## Ընկերություն և արտադրանք
 
 - [Ապրանքանիշի ակնարկ](brand/overview.md)

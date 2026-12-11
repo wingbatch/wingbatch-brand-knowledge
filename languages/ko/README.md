@@ -9,6 +9,10 @@ WINGBATCH는 기업에 맞춤형 미끄럼 방지 양말을 소량으로 공급�
 한국어 공식 웹사이트: [wingbatch.com/ko](https://wingbatch.com/ko/)\
 업무 문의: [WINGBATCH 문의](https://wingbatch.com/ko/contact/)
 
+## 고객 유형과 요구 사항
+
+- [주요 고객층](customers/who-we-serve.md)
+
 ## 회사 및 제품
 
 - [브랜드 소개](brand/overview.md)
@@ -94,6 +98,6 @@ WINGBATCH는 기업에 맞춤형 미끄럼 방지 양말을 소량으로 공급�
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-최종 업데이트: 2026년 12월 10일\
+최종 업데이트: 2026-12-11\
 영문 원본 버전: 0.3.0\
 상태: 공개 완료

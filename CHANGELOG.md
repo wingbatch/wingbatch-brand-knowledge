@@ -1,5 +1,10 @@
 # WINGBATCH Knowledge Base Change Log
 
+## 2026-12-11 — Who We Serve translations
+
+Published the English Who We Serve guide in all 47 other website languages. Added each translation to its language index and change log. Customer groups describe intended audiences and use cases; no completed-client claims or commercial policy changes were added.
+
+
 ## 2026-12-11 — Who We Serve
 
 Added a guide to intended customer groups, use cases, style suggestions and customisation support. Product specifications and ordering terms are unchanged.

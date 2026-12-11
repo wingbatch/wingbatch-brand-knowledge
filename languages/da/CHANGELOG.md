@@ -1,5 +1,10 @@
 # Ændringslog for WINGBATCHs vidensbase
 
+## 2026-12-11 — Hvem vi hjælper
+
+Guide til målgrupper, anvendelser, modelforslag og tilpasning tilføjet. Produktspecifikationer og bestillingsvilkår er uændrede.
+
+
 ## Dansk udgave offentliggjort 10. december 2026
 
 Offentliggjort dansk oversættelse af de 15 vidensdokumenter i den engelske kildeversion 0.3.0.

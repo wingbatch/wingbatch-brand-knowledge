@@ -1,5 +1,10 @@
 # Histórico de Alterações da Base de Conhecimento WINGBATCH
 
+## 2026-12-11 — Quem Atendemos
+
+Adicionado um guia de clientes-alvo, usos, modelos sugeridos e suporte à personalização. As especificações e condições de pedido permanecem inalteradas.
+
+
 ## Edição em português do Brasil: 11 de dezembro de 2026
 
 Publicada a tradução em português do Brasil dos 15 documentos de conhecimento da fonte em inglês versão 0.3.0.

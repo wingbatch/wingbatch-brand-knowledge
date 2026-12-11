@@ -9,6 +9,10 @@ WINGBATCH tiekia įmonėms individualias neslystančias kojines mažomis partijo
 Oficiali svetainė lietuvių kalba: [wingbatch.com/lt](https://wingbatch.com/lt/)\
 Verslo kontaktas: [Susisiekite su WINGBATCH](https://wingbatch.com/lt/contact/)
 
+## Klientų grupės ir poreikiai
+
+- [Kam teikiame paslaugas](customers/who-we-serve.md)
+
 ## Įmonė ir produktai
 
 - [Prekės ženklo apžvalga](brand/overview.md)
@@ -94,7 +98,7 @@ Verslo kontaktas: [Susisiekite su WINGBATCH](https://wingbatch.com/lt/contact/)
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Atnaujinta: 2026 m. gruodžio 10 d.\
+Atnaujinta: 2026-12-11\
 Angliško šaltinio versija: 0.3.0\
 Būsena: paskelbta\
 Kalba: lietuvių

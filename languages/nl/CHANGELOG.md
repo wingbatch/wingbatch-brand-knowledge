@@ -1,5 +1,10 @@
 # Wijzigingslogboek van de WINGBATCH-kennisbank
 
+## 2026-12-11 — Voor wie wij werken
+
+Gids toegevoegd over beoogde klantgroepen, toepassingen, modelvoorstellen en personalisatieondersteuning. Productspecificaties en bestelvoorwaarden blijven gelijk.
+
+
 ## Nederlandse editie gepubliceerd op 10 december 2026
 
 Publicatie van de Nederlandse vertaling van de 15 kennisdocumenten uit de Engelse referentieversie 0.3.0.

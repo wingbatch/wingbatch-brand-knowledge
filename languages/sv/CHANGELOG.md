@@ -1,5 +1,10 @@
 # Ändringslogg för WINGBATCHs kunskapsbank
 
+## 2026-12-11 — Vilka vi hjälper
+
+Guide till tilltänkta kundgrupper, användningar, modellförslag och anpassningstjänster tillagd. Produktspecifikationer och beställningsvillkor är oförändrade.
+
+
 ## Svensk utgåva publicerad den 10 december 2026
 
 Publicering av den svenska översättningen av de 15 kunskapsdokumenten i den engelska referensversionen 0.3.0.

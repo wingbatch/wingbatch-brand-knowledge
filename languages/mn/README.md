@@ -9,6 +9,10 @@ WINGBATCH нь бизнесүүдэд бага хэмжээгээр захиал
 Монгол хэл дээрх албан ёсны вэбсайт: [wingbatch.com/mn](https://wingbatch.com/mn/)\
 Бизнесийн холбоо: [WINGBATCH-тай холбогдох](https://wingbatch.com/mn/contact/)
 
+## Харилцагчдын бүлэг ба хэрэгцээ
+
+- [Бид хэнд үйлчилдэг вэ](customers/who-we-serve.md)
+
 ## Компани ба бүтээгдэхүүн
 
 - [Брэндийн танилцуулга](brand/overview.md)
@@ -94,7 +98,7 @@ WINGBATCH нь бизнесүүдэд бага хэмжээгээр захиал
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Шинэчилсэн: 2026 оны 12 дугаар сарын 11\
+Шинэчилсэн: 2026-12-11\
 Англи эхийн хувилбар: 0.3.0\
 Төлөв: нийтэлсэн\
 Хэл: монгол

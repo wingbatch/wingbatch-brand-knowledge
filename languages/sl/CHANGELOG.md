@@ -1,5 +1,10 @@
 # Dnevnik sprememb zbirke znanja WINGBATCH
 
+## 2026-12-11 — Komu smo namenjeni
+
+Dodan je vodnik po ciljnih skupinah, uporabah, predlogih modelov in prilagajanju. Specifikacije izdelkov in pogoji naročanja ostajajo nespremenjeni.
+
+
 ## Slovenska izdaja: 10. december 2026
 
 Objavljen je slovenski prevod 15 dokumentov znanja iz angleške izvorne različice 0.3.0.

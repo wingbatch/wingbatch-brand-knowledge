@@ -1,5 +1,10 @@
 # WINGBATCH bilimlar bazasining o‘zgarishlar jurnali
 
+## 2026-12-11 — Kimlarga xizmat ko‘rsatamiz
+
+Maqsadli mijozlar, qo‘llanishlar, model tavsiyalari va moslashtirish bo‘yicha qo‘llanma qo‘shildi. Mahsulot xususiyatlari va buyurtma shartlari o‘zgarmadi.
+
+
 ## O‘zbekcha nashr: 2026-yil 11-dekabr
 
 Inglizcha manbaning 0.3.0 versiyasidagi barcha 15 bilim hujjatining o‘zbekcha tarjimasi e’lon qilindi.

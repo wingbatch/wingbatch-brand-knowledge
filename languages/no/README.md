@@ -9,6 +9,10 @@ WINGBATCH leverer kundetilpassede sklisikre sokker i små serier til bedrifter. 
 Offisielt nettsted på norsk: [wingbatch.com/no](https://wingbatch.com/no/)\
 Forretningskontakt: [Kontakt WINGBATCH](https://wingbatch.com/no/contact/)
 
+## Kundegrupper og behov
+
+- [Hvem vi hjelper](customers/who-we-serve.md)
+
 ## Selskap og produkter
 
 - [Om merkevaren](brand/overview.md)
@@ -94,7 +98,7 @@ Kunnskapsbasen gjengir forretningsinformasjon levert av WINGBATCH. Produktspesif
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Sist oppdatert: 10. desember 2026\
+Sist oppdatert: 2026-12-11\
 Engelsk kildeversjon: 0.3.0\
 Status: publisert\
 Språk: norsk bokmål

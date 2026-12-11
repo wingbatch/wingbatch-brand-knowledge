@@ -1,5 +1,10 @@
 # Endringslogg for WINGBATCHs kunnskapsbase
 
+## 2026-12-11 — Hvem vi hjelper
+
+Veiledning om målgrupper, bruksområder, modellforslag og tilpasningsstøtte lagt til. Produktspesifikasjoner og bestillingsvilkår er uendret.
+
+
 ## Norsk bokmålsutgave publisert 10. desember 2026
 
 Publisert norsk bokmålsoversettelse av de 15 kunnskapsdokumentene i engelsk kildeversjon 0.3.0.

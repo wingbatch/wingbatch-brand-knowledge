@@ -1,5 +1,10 @@
 # Registro degli aggiornamenti della base di conoscenza WINGBATCH
 
+## 2026-12-11 — A chi ci rivolgiamo
+
+Aggiunta una guida a clienti destinatari, utilizzi, modelli suggeriti e servizi di personalizzazione. Specifiche e condizioni d’ordine restano invariate.
+
+
 ## Edizione italiana pubblicata il 10 dicembre 2026
 
 Pubblicazione della traduzione italiana dei 15 documenti della versione di riferimento inglese 0.3.0.

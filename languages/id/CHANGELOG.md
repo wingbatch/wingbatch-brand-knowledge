@@ -1,5 +1,10 @@
 # Riwayat Perubahan Basis Pengetahuan WINGBATCH
 
+## 2026-12-11 — Pelanggan yang Kami Layani
+
+Panduan pelanggan sasaran, penggunaan, saran model, dan dukungan kustomisasi ditambahkan. Spesifikasi produk dan ketentuan pemesanan tidak berubah.
+
+
 ## Edisi bahasa Indonesia: 11 Desember 2026
 
 Terjemahan bahasa Indonesia dari seluruh 15 dokumen pengetahuan sumber bahasa Inggris versi 0.3.0 telah dipublikasikan.

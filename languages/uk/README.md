@@ -9,6 +9,10 @@ WINGBATCH постачає компаніям протиковзні шкарп�
 Офіційний сайт українською: [wingbatch.com/uk](https://wingbatch.com/uk/)\
 Діловий контакт: [Зв’язатися з WINGBATCH](https://wingbatch.com/uk/contact/)
 
+## Групи клієнтів і потреби
+
+- [Для кого ми працюємо](customers/who-we-serve.md)
+
 ## Компанія та продукція
 
 - [Огляд бренду](brand/overview.md)
@@ -94,7 +98,7 @@ WINGBATCH постачає компаніям протиковзні шкарп�
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Оновлено: 11 грудня 2026 року\
+Оновлено: 2026-12-11\
 Версія англомовного джерела: 0.3.0\
 Статус: опубліковано\
 Мова: українська

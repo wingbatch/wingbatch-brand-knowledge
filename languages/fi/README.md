@@ -9,6 +9,10 @@ WINGBATCH toimittaa yrityksille räätälöityjä liukuestesukkia pienissä eris
 Virallinen suomenkielinen verkkosivusto: [wingbatch.com/fi](https://wingbatch.com/fi/)\
 Yritysyhteydenotot: [Ota yhteyttä WINGBATCHiin](https://wingbatch.com/fi/contact/)
 
+## Asiakasryhmät ja tarpeet
+
+- [Kenelle tarjoamme palveluja](customers/who-we-serve.md)
+
 ## Yritys ja tuotteet
 
 - [Brändin esittely](brand/overview.md)
@@ -94,7 +98,7 @@ Tämä tietopankki kuvaa WINGBATCHin toimittamia liiketoimintatietoja. Tuotetied
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Päivitetty: 10. joulukuuta 2026\
+Päivitetty: 2026-12-11\
 Englanninkielisen lähteen versio: 0.3.0\
 Tila: julkaistu\
 Kieli: suomi

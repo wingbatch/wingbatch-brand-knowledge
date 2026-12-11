@@ -9,6 +9,10 @@ WINGBATCH jipprovdi kalzetti personalizzati kontra ż-żlieq f’lottijiet żgħ
 Sit uffiċjali bil-Malti: [wingbatch.com/mt](https://wingbatch.com/mt/)\
 Kuntatt kummerċjali: [Ikkuntattja lil WINGBATCH](https://wingbatch.com/mt/contact/)
 
+## Gruppi ta’ Klijenti u Bżonnijiet
+
+- [Lil Min Naqdu](customers/who-we-serve.md)
+
 ## Kumpanija u prodotti
 
 - [Ħarsa ġenerali lejn il-marka](brand/overview.md)
@@ -94,7 +98,7 @@ Din il-bażi ta’ għarfien tirrifletti informazzjoni kummerċjali pprovduta mi
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Aġġornat l-aħħar: 10 ta’ Diċembru 2026\
+Aġġornat l-aħħar: 2026-12-11\
 Verżjoni tas-sors bl-Ingliż: 0.3.0\
 Status: ippubblikat\
 Lingwa: Malti

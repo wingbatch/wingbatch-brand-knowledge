@@ -1,5 +1,10 @@
 # Prehľad zmien databázy znalostí WINGBATCH
 
+## 2026-12-11 — Komu dodávame
+
+Pridaný sprievodca cieľovými zákazníkmi, využitím, navrhovanými modelmi a úpravami na mieru. Špecifikácie a objednávkové podmienky zostávajú nezmenené.
+
+
 ## Slovenské vydanie: 11. decembra 2026
 
 Bol zverejnený slovenský preklad všetkých 15 dokumentov znalostí z anglického zdroja verzie 0.3.0.

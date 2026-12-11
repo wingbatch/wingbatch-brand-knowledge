@@ -9,6 +9,10 @@ WINGBATCH dostarcza firmom skarpety antypoślizgowe na zamówienie w małych par
 Oficjalna witryna w języku polskim: [wingbatch.com/pl](https://wingbatch.com/pl/)\
 Kontakt biznesowy: [Kontakt z WINGBATCH](https://wingbatch.com/pl/contact/)
 
+## Grupy klientów i potrzeby
+
+- [Dla kogo pracujemy](customers/who-we-serve.md)
+
 ## Firma i produkty
 
 - [Informacje o marce](brand/overview.md)
@@ -94,6 +98,6 @@ Ta baza wiedzy odzwierciedla informacje biznesowe przekazane przez WINGBATCH. Sp
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Ostatnia aktualizacja: 10 grudnia 2026\
+Ostatnia aktualizacja: 2026-12-11\
 Wersja źródła angielskiego: 0.3.0\
 Status: opublikowano

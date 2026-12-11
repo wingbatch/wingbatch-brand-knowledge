@@ -1,5 +1,10 @@
 # Jurnalul modificărilor bazei de cunoștințe WINGBATCH
 
+## 2026-12-11 — Cui ne adresăm
+
+S-a adăugat un ghid despre clienții vizați, utilizări, modele sugerate și personalizare. Specificațiile și condițiile de comandă rămân neschimbate.
+
+
 ## Ediția în română: 10 decembrie 2026
 
 A fost publicată traducerea în română a celor 15 documente de cunoștințe din versiunea sursei în engleză 0.3.0.

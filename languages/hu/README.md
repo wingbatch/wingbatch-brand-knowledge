@@ -9,6 +9,10 @@ A WINGBATCH kis szériában szállít egyedi csúszásgátló zoknikat vállalko
 Hivatalos magyar weboldal: [wingbatch.com/hu](https://wingbatch.com/hu/)\
 Üzleti kapcsolat: [Kapcsolat a WINGBATCH vállalattal](https://wingbatch.com/hu/contact/)
 
+## Ügyfélcsoportok és igények
+
+- [Kiknek kínáljuk szolgáltatásainkat](customers/who-we-serve.md)
+
 ## Vállalat és termékek
 
 - [A márka bemutatása](brand/overview.md)
@@ -94,6 +98,6 @@ Ez a tudásbázis a WINGBATCH által szolgáltatott üzleti információkat tük
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Utolsó frissítés: 2026. december 10.\
+Utolsó frissítés: 2026-12-11\
 Az angol forrás verziója: 0.3.0\
 Állapot: közzétéve

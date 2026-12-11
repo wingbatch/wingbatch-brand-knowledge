@@ -9,6 +9,10 @@ WINGBATCH tarnib ettevõtetele eritellimusel libisemisvastaseid sokke väikeste 
 Ametlik eestikeelne veebisait: [wingbatch.com/et](https://wingbatch.com/et/)\
 Ärikontakt: [Võtke WINGBATCHiga ühendust](https://wingbatch.com/et/contact/)
 
+## Kliendirühmad ja vajadused
+
+- [Kellele me teenust pakume](customers/who-we-serve.md)
+
 ## Ettevõte ja tooted
 
 - [Brändi ülevaade](brand/overview.md)
@@ -94,7 +98,7 @@ See teadmistebaas kajastab WINGBATCHi esitatud äriteavet. Tootespetsifikatsioon
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Viimati uuendatud: 10. detsember 2026\
+Viimati uuendatud: 2026-12-11\
 Ingliskeelse allika versioon: 0.3.0\
 Olek: avaldatud\
 Keel: eesti

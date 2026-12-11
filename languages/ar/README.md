@@ -9,6 +9,10 @@
 الموقع الرسمي بالعربية: [wingbatch.com/ar](https://wingbatch.com/ar/)\
 التواصل التجاري: [التواصل مع WINGBATCH](https://wingbatch.com/ar/contact/)
 
+## فئات العملاء واحتياجاتهم
+
+- [الفئات التي نخدمها](customers/who-we-serve.md)
+
 ## الشركة والمنتجات
 
 - [نبذة عن العلامة التجارية](brand/overview.md)
@@ -94,7 +98,7 @@
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-آخر تحديث: 10 ديسمبر 2026\
+آخر تحديث: 2026-12-11\
 إصدار المصدر الإنجليزي: 0.3.0\
 الحالة: منشور\
 اللغة: العربية

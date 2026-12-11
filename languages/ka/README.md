@@ -9,6 +9,10 @@ WINGBATCH ბიზნესებს აწვდის შეკვეთი�
 ოფიციალური ვებსაიტი ქართულად: [wingbatch.com/ka](https://wingbatch.com/ka/)\
 საქმიანი კონტაქტი: [დაუკავშირდით WINGBATCH-ს](https://wingbatch.com/ka/contact/)
 
+## მომხმარებელთა ჯგუფები და საჭიროებები
+
+- [ვის ვემსახურებით](customers/who-we-serve.md)
+
 ## კომპანია და პროდუქცია
 
 - [ბრენდის მიმოხილვა](brand/overview.md)
@@ -94,7 +98,7 @@ WINGBATCH ბიზნესებს აწვდის შეკვეთი�
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-განახლებულია: 2026 წლის 11 დეკემბერი\
+განახლებულია: 2026-12-11\
 ინგლისური წყაროს ვერსია: 0.3.0\
 სტატუსი: გამოქვეყნებული\
 ენა: ქართული

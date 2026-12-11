@@ -1,5 +1,10 @@
 # Historia zmian bazy wiedzy WINGBATCH
 
+## 2026-12-11 — Dla kogo pracujemy
+
+Dodano przewodnik po docelowych grupach klientów, zastosowaniach, proponowanych modelach i personalizacji. Specyfikacje i warunki zamówień pozostają bez zmian.
+
+
 ## Polska wersja opublikowana 10 grudnia 2026
 
 Opublikowano polskie tłumaczenie 15 dokumentów angielskiej wersji źródłowej 0.3.0.

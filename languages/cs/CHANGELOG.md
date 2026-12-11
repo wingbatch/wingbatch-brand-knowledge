@@ -1,5 +1,10 @@
 # Přehled změn znalostní báze WINGBATCH
 
+## 2026-12-11 — Komu dodáváme
+
+Přidán průvodce cílovými zákazníky, využitím, doporučenými modely a úpravami na míru. Specifikace a objednací podmínky zůstávají beze změny.
+
+
 ## Česká verze zveřejněna 10. prosince 2026
 
 Zveřejněn český překlad 15 znalostních dokumentů anglické zdrojové verze 0.3.0.

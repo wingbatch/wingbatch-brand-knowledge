@@ -9,6 +9,10 @@ WINGBATCH levererar kundanpassade halkfria strumpor i små serier till företag.
 Officiell webbplats på svenska: [wingbatch.com/sv](https://wingbatch.com/sv/)\
 Affärskontakt: [Kontakta WINGBATCH](https://wingbatch.com/sv/contact/)
 
+## Kundgrupper och behov
+
+- [Vilka vi hjälper](customers/who-we-serve.md)
+
 ## Företag och produkter
 
 - [Varumärkesöversikt](brand/overview.md)
@@ -93,6 +97,6 @@ Kunskapsbanken återger affärsinformation som lämnats av WINGBATCH. Produktspe
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Senast uppdaterad: 10 december 2026\
+Senast uppdaterad: 2026-12-11\
 Version av den engelska källan: 0.3.0\
 Språk: svenska

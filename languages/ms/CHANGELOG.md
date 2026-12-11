@@ -1,5 +1,10 @@
 # Log Perubahan Pangkalan Pengetahuan WINGBATCH
 
+## 2026-12-11 — Pelanggan yang Kami Layani
+
+Panduan kumpulan pelanggan sasaran, kegunaan, cadangan gaya dan sokongan penyesuaian ditambah. Spesifikasi produk dan syarat pesanan tidak berubah.
+
+
 ## Edisi Bahasa Melayu (Malaysia): 10 Disember 2026
 
 Terjemahan Bahasa Melayu bagi 15 dokumen pengetahuan versi sumber bahasa Inggeris 0.3.0 diterbitkan.

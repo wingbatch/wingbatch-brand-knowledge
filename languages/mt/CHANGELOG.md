@@ -1,5 +1,10 @@
 # Reġistru tal-bidliet tal-bażi ta’ għarfien WINGBATCH
 
+## 2026-12-11 — Lil Min Naqdu
+
+Żdiedet gwida għall-klijenti fil-mira, użi, stili suġġeriti u personalizzazzjoni. L-ispeċifikazzjonijiet u l-kundizzjonijiet tal-ordni ma nbidlux.
+
+
 ## Edizzjoni bil-Malti: 10 ta’ Diċembru 2026
 
 Ġiet ippubblikata t-traduzzjoni bil-Malti tal-15-il dokument ta’ għarfien mill-verżjoni tas-sors bl-Ingliż 0.3.0.

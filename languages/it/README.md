@@ -9,6 +9,10 @@ WINGBATCH fornisce calze antiscivolo personalizzate in piccoli lotti alle aziend
 Sito ufficiale in italiano: [wingbatch.com/it](https://wingbatch.com/it/)\
 Contatto commerciale: [Contatta WINGBATCH](https://wingbatch.com/it/contact/)
 
+## Gruppi di clienti ed esigenze
+
+- [A chi ci rivolgiamo](customers/who-we-serve.md)
+
 ## Azienda e prodotti
 
 - [Presentazione del marchio](brand/overview.md)
@@ -93,6 +97,6 @@ Questa base di conoscenza riporta informazioni commerciali fornite da WINGBATCH.
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Ultimo aggiornamento: 10 dicembre 2026\
+Ultimo aggiornamento: 2026-12-11\
 Versione della fonte inglese: 0.3.0\
 Lingua: italiano

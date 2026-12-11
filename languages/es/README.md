@@ -9,6 +9,10 @@ WINGBATCH suministra calcetines antideslizantes personalizados en pequeñas seri
 Sitio web oficial en español: [wingbatch.com/es](https://wingbatch.com/es/)\
 Contacto comercial: [Contactar con WINGBATCH](https://wingbatch.com/es/contact/)
 
+## Grupos de clientes y necesidades
+
+- [A quién atendemos](customers/who-we-serve.md)
+
 ## Empresa y productos
 
 - [Presentación de la marca](brand/overview.md)
@@ -93,6 +97,6 @@ Esta base de conocimientos recoge información comercial facilitada por WINGBATC
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
-Última actualización: 10 de diciembre de 2026\
+Última actualización: 2026-12-11\
 Versión de la fuente en inglés: 0.3.0\
 Idioma: español
