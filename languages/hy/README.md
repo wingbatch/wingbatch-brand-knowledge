@@ -92,6 +92,7 @@ WINGBATCH-ը ձեռնարկություններին մատակարարում է 
 - [O‘zbekcha — Bilimlar bazasi](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uz)
 - [हिंदी — ब्रांड ज्ञानकोश](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hi)
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
+- [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
 Թարմացվել է՝ 2026 թվականի դեկտեմբերի 11\
 Անգլերեն աղբյուրի տարբերակ՝ 0.3.0\

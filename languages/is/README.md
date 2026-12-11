@@ -92,6 +92,7 @@ Viðskiptasamskipti: [Hafa samband við WINGBATCH](https://wingbatch.com/is/cont
 - [O‘zbekcha — Bilimlar bazasi](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uz)
 - [हिंदी — ब्रांड ज्ञानकोश](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hi)
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
+- [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
 Síðast uppfært: 10. desember 2026\
 Útgáfa ensks frumtexta: 0.3.0\
