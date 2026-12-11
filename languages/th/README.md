@@ -87,6 +87,7 @@ WINGBATCH จัดหาถุงเท้ากันลื่นสั่ง�
 - [ქართული — ცოდნის ბაზა](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ka)
 - [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
 - [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
+- [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
 
 อัปเดตล่าสุด: 10 ธันวาคม ค.ศ. 2026\
 เวอร์ชันต้นฉบับภาษาอังกฤษ: 0.3.0\

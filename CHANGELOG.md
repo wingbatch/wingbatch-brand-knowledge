@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Armenian edition published on 11 December 2026
+
+- Added Armenian translations of the 15 English knowledge documents under `languages/hy/`, including all 15 procurement questions and answers.
+- Linked Armenian documents to the corresponding Armenian official website resources under `/hy/` (hy-AM).
+- Added Armenian directory navigation to all 42 previously published knowledge indexes, including English and Bosnian.
+
+The Armenian edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Bosnian edition published on 11 December 2026
 
 - Added Bosnian translations of the 15 English knowledge documents under `languages/bs/`, including all 15 procurement questions and answers.
