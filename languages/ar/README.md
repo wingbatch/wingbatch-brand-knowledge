@@ -84,6 +84,7 @@
 - [Українська — База знань](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uk)
 - [Қазақша — Білім базасы](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/kk)
 - [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
+- [ქართული — ცოდნის ბაზა](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ka)
 
 آخر تحديث: 10 ديسمبر 2026\
 إصدار المصدر الإنجليزي: 0.3.0\

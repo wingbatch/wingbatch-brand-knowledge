@@ -83,6 +83,7 @@ Esta base de conhecimentos apresenta informações comerciais fornecidas pela WI
 - [Українська — База знань](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uk)
 - [Қазақша — Білім базасы](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/kk)
 - [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
+- [ქართული — ცოდნის ბაზა](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ka)
 
 Última atualização: 10 de dezembro de 2026\
 Versão da fonte em inglês: 0.3.0\

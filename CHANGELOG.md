@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Georgian edition published on 11 December 2026
+
+- Added Georgian translations of the 15 English knowledge documents under `languages/ka/`, including all 15 procurement questions and answers.
+- Linked Georgian documents to the corresponding Georgian official website resources under `/ka/` (ka-GE).
+- Added Georgian directory navigation to all 39 previously published knowledge indexes, including English and Mongolian.
+
+The Georgian edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Mongolian edition published on 11 December 2026
 
 - Added Mongolian translations of the 15 English knowledge documents under `languages/mn/`, including all 15 procurement questions and answers.
