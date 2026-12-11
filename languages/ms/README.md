@@ -83,6 +83,7 @@ Pangkalan pengetahuan ini mencerminkan maklumat perniagaan yang diberikan oleh W
 - [Slovenčina — Databáza znalostí](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sk)
 - [Українська — База знань](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uk)
 - [Қазақша — Білім базасы](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/kk)
+- [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
 
 Dikemas kini: 10 Disember 2026\
 Versi sumber bahasa Inggeris: 0.3.0\

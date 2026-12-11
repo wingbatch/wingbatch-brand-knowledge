@@ -83,6 +83,7 @@ WINGBATCH поставляет компаниям противоскользящ
 - [Slovenčina — Databáza znalostí](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sk)
 - [Українська — База знань](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uk)
 - [Қазақша — Білім базасы](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/kk)
+- [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
 
 Последнее обновление: 10 декабря 2026\
 Версия английского источника: 0.3.0\

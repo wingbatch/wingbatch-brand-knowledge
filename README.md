@@ -49,6 +49,7 @@ Business contact: [Contact WINGBATCH](https://wingbatch.com/contact/)
 - [Slovenčina — Databáza znalostí](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sk)
 - [Українська — База знань](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uk)
 - [Қазақша — Білім базасы](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/kk)
+- [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
 
 ## Company and products
 

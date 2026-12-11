@@ -82,6 +82,7 @@ Deze kennisbank geeft zakelijke informatie weer die door WINGBATCH is verstrekt.
 - [Slovenčina — Databáza znalostí](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sk)
 - [Українська — База знань](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uk)
 - [Қазақша — Білім базасы](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/kk)
+- [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
 
 Laatst bijgewerkt: 10 december 2026\
 Versie van de Engelse bron: 0.3.0\
