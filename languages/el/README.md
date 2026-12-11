@@ -85,6 +85,7 @@
 - [Қазақша — Білім базасы](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/kk)
 - [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
 - [ქართული — ცოდნის ბაზა](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ka)
+- [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
 
 Τελευταία ενημέρωση: 10 Δεκεμβρίου 2026\
 Έκδοση αγγλικής πηγής: 0.3.0\

@@ -85,6 +85,7 @@ Viðskiptasamskipti: [Hafa samband við WINGBATCH](https://wingbatch.com/is/cont
 - [Қазақша — Білім базасы](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/kk)
 - [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
 - [ქართული — ცოდნის ბაზა](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ka)
+- [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
 
 Síðast uppfært: 10. desember 2026\
 Útgáfa ensks frumtexta: 0.3.0\

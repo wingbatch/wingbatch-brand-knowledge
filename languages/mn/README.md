@@ -85,6 +85,7 @@ WINGBATCH нь бизнесүүдэд бага хэмжээгээр захиал
 - [Қазақша — Білім базасы](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/kk)
 - [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
 - [ქართული — ცოდნის ბაზა](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ka)
+- [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
 
 Шинэчилсэн: 2026 оны 12 дугаар сарын 11\
 Англи эхийн хувилбар: 0.3.0\

@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Albanian edition published on 11 December 2026
+
+- Added Albanian translations of the 15 English knowledge documents under `languages/sq/`, including all 15 procurement questions and answers.
+- Linked Albanian documents to the corresponding Albanian official website resources under `/sq/` (sq-AL).
+- Added Albanian directory navigation to all 40 previously published knowledge indexes, including English and Georgian.
+
+The Albanian edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Georgian edition published on 11 December 2026
 
 - Added Georgian translations of the 15 English knowledge documents under `languages/ka/`, including all 15 procurement questions and answers.

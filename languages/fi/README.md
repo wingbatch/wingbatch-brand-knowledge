@@ -85,6 +85,7 @@ Tämä tietopankki kuvaa WINGBATCHin toimittamia liiketoimintatietoja. Tuotetied
 - [Қазақша — Білім базасы](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/kk)
 - [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
 - [ქართული — ცოდნის ბაზა](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ka)
+- [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
 
 Päivitetty: 10. joulukuuta 2026\
 Englanninkielisen lähteen versio: 0.3.0\
