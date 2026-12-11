@@ -1,5 +1,10 @@
 # WINGBATCH Knowledge Base Change Log
 
+## 2026-12-11 — Who We Serve
+
+Added a guide to intended customer groups, use cases, style suggestions and customisation support. Product specifications and ordering terms are unchanged.
+
+
 ## Portuguese (Brazil) edition published on 11 December 2026
 
 - Added Brazilian Portuguese (pt-BR) translations of the 15 English knowledge documents under `languages/pt-br/`, including all 15 procurement questions and answers.

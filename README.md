@@ -60,6 +60,10 @@ Business contact: [Contact WINGBATCH](https://wingbatch.com/contact/)
 - [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 - [Português (Brasil) — Base de Conhecimento](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/pt-br)
 
+## Customer Groups and Needs
+
+- [Who We Serve](customers/who-we-serve.md)
+
 ## Company and products
 
 - [Brand overview](brand/overview.md)
@@ -94,5 +98,5 @@ Business contact: [Contact WINGBATCH](https://wingbatch.com/contact/)
 
 This knowledge base reflects business information supplied by WINGBATCH. Product specifications, special customization requirements, quotations, shipping eligibility, and applicable trade terms are confirmed for each order. An enquiry, design preview, or sample is not a completed customer delivery.
 
-Last updated: 9 December 2026\
+Last updated: 2026-12-11\
 Version: 0.3.0
