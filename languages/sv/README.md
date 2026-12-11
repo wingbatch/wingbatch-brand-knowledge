@@ -79,6 +79,7 @@ Kunskapsbanken återger affärsinformation som lämnats av WINGBATCH. Produktspe
 - [Latviešu — Zināšanu bāze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lv)
 - [Română — Bază de cunoștințe](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ro)
 - [Srpski (latinica) — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sr)
+- [Slovenčina — Databáza znalostí](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sk)
 
 Senast uppdaterad: 10 december 2026\
 Version av den engelska källan: 0.3.0\

@@ -79,6 +79,7 @@ Questa base di conoscenza riporta informazioni commerciali fornite da WINGBATCH.
 - [Latviešu — Zināšanu bāze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lv)
 - [Română — Bază de cunoștințe](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ro)
 - [Srpski (latinica) — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sr)
+- [Slovenčina — Databáza znalostí](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sk)
 
 Ultimo aggiornamento: 10 dicembre 2026\
 Versione della fonte inglese: 0.3.0\

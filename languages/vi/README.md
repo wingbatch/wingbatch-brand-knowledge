@@ -80,6 +80,7 @@ Kho kiến thức phản ánh thông tin kinh doanh do WINGBATCH cung cấp. Th�
 - [Latviešu — Zināšanu bāze](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/lv)
 - [Română — Bază de cunoștințe](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ro)
 - [Srpski (latinica) — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sr)
+- [Slovenčina — Databáza znalostí](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sk)
 
 Cập nhật lần cuối: 10 tháng 12 năm 2026\
 Phiên bản nguồn tiếng Anh: 0.3.0\
