@@ -82,6 +82,7 @@ Această bază de cunoștințe reflectă informațiile comerciale furnizate de W
 - [Srpski (latinica) — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sr)
 - [Slovenčina — Databáza znalostí](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sk)
 - [Українська — База знань](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uk)
+- [Қазақша — Білім базасы](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/kk)
 
 Ultima actualizare: 10 decembrie 2026\
 Versiunea sursei în engleză: 0.3.0\

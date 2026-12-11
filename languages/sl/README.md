@@ -82,6 +82,7 @@ Ta zbirka znanja odraža poslovne informacije, ki jih je posredoval WINGBATCH. S
 - [Srpski (latinica) — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sr)
 - [Slovenčina — Databáza znalostí](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sk)
 - [Українська — База знань](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uk)
+- [Қазақша — Білім базасы](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/kk)
 
 Nazadnje posodobljeno: 10. december 2026\
 Različica angleškega vira: 0.3.0\

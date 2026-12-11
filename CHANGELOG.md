@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Kazakh edition published on 11 December 2026
+
+- Added Kazakh translations of the 15 English knowledge documents under `languages/kk/`, including all 15 procurement questions and answers.
+- Linked Kazakh documents to the corresponding Kazakh official website resources under `/kk/` (kk-KZ).
+- Added Kazakh directory navigation to all 37 previously published knowledge indexes, including English and Ukrainian.
+
+The Kazakh edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Ukrainian edition published on 11 December 2026
 
 - Added Ukrainian translations of the 15 English knowledge documents under `languages/uk/`, including all 15 procurement questions and answers.

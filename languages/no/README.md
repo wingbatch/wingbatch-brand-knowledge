@@ -82,6 +82,7 @@ Kunnskapsbasen gjengir forretningsinformasjon levert av WINGBATCH. Produktspesif
 - [Srpski (latinica) — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sr)
 - [Slovenčina — Databáza znalostí](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sk)
 - [Українська — База знань](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uk)
+- [Қазақша — Білім базасы](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/kk)
 
 Sist oppdatert: 10. desember 2026\
 Engelsk kildeversjon: 0.3.0\

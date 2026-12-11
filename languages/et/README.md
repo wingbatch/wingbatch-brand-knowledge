@@ -82,6 +82,7 @@ See teadmistebaas kajastab WINGBATCHi esitatud äriteavet. Tootespetsifikatsioon
 - [Srpski (latinica) — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sr)
 - [Slovenčina — Databáza znalostí](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sk)
 - [Українська — База знань](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uk)
+- [Қазақша — Білім базасы](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/kk)
 
 Viimati uuendatud: 10. detsember 2026\
 Ingliskeelse allika versioon: 0.3.0\
