@@ -80,6 +80,7 @@ Diese Wissensdatenbank gibt die von WINGBATCH bereitgestellten Geschäftsinforma
 - [Română — Bază de cunoștințe](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ro)
 - [Srpski (latinica) — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sr)
 - [Slovenčina — Databáza znalostí](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sk)
+- [Українська — База знань](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uk)
 
 Zuletzt aktualisiert: 10. Dezember 2026\
 Version der englischen Quelle: 0.3.0\

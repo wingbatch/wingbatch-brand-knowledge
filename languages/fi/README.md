@@ -81,6 +81,7 @@ Tämä tietopankki kuvaa WINGBATCHin toimittamia liiketoimintatietoja. Tuotetied
 - [Română — Bază de cunoștințe](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ro)
 - [Srpski (latinica) — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sr)
 - [Slovenčina — Databáza znalostí](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sk)
+- [Українська — База знань](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uk)
 
 Päivitetty: 10. joulukuuta 2026\
 Englanninkielisen lähteen versio: 0.3.0\

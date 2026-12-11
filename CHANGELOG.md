@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Ukrainian edition published on 11 December 2026
+
+- Added Ukrainian translations of the 15 English knowledge documents under `languages/uk/`, including all 15 procurement questions and answers.
+- Linked Ukrainian documents to the corresponding Ukrainian official website resources under `/uk/` (uk-UA).
+- Added Ukrainian directory navigation to all 36 previously published knowledge indexes, including English and Slovak.
+
+The Ukrainian edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Slovak edition published on 11 December 2026
 
 - Added Slovak translations of the 15 English knowledge documents under `languages/sk/`, including all 15 procurement questions and answers.
