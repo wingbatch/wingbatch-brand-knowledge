@@ -81,6 +81,6 @@ Publicering av den första engelska kunskapsbanken.
 
 Den första engelska versionen publicerades den 9 december 2026 som ett fristående offentligt arkiv med varumärkeskunskap. Den kommersiella webbplatsen ändrades inte vid denna första publicering.
 
-Senast uppdaterad: 10 december 2026\
+Senast uppdaterad: 2026-12-11\
 Version av den engelska källan: 0.3.0\
 Språk: svenska

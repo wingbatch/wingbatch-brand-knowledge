@@ -281,7 +281,7 @@ Publicēta sākotnējā angļu zināšanu bāze.
 
 Sākotnējā angļu versija publicēta 2026. gada 9. decembrī kā neatkarīgs publisks zīmola zināšanu repozitorijs. Šīs sākotnējās publicēšanas ietvaros komerciālā vietne netika mainīta.
 
-Atjaunināts: 2026. gada 10. decembrī\
+Atjaunināts: 2026-12-11\
 Angļu avota versija: 0.3.0\
 Statuss: publicēts\
 Valoda: latviešu

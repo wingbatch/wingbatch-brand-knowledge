@@ -257,7 +257,7 @@ Avaldati esialgne ingliskeelne teadmistebaas.
 
 Esialgne ingliskeelne väljaanne avaldati 9. detsembril 2026 iseseisva avaliku bränditeadmiste hoidlana. Ärilist veebisaiti selle esialgse avaldamise käigus ei muudetud.
 
-Viimati uuendatud: 10. detsember 2026\
+Viimati uuendatud: 2026-12-11\
 Ingliskeelse allika versioon: 0.3.0\
 Olek: avaldatud\
 Keel: eesti

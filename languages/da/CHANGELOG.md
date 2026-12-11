@@ -145,7 +145,7 @@ Offentliggjort den første engelske vidensbase.
 
 Den første engelske udgave blev offentliggjort 9. december 2026 som et selvstændigt offentligt arkiv for brandviden. Den kommercielle hjemmeside blev ikke ændret som led i den første offentliggørelse.
 
-Senest opdateret: 10. december 2026\
+Senest opdateret: 2026-12-11\
 Engelsk kildeversion: 0.3.0\
 Status: udgivet\
 Sprog: dansk

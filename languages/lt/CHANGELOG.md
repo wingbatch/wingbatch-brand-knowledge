@@ -273,7 +273,7 @@ Paskelbta pradinė angliška žinių bazė.
 
 Pradinė angliška versija paskelbta 2026 m. gruodžio 9 d. kaip nepriklausoma vieša prekės ženklo žinių saugykla. Komercinė svetainė šio pradinio paskelbimo metu nebuvo keičiama.
 
-Atnaujinta: 2026 m. gruodžio 10 d.\
+Atnaujinta: 2026-12-11\
 Angliško šaltinio versija: 0.3.0\
 Būsena: paskelbta\
 Kalba: lietuvių

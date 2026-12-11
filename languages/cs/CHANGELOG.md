@@ -153,7 +153,7 @@ Zveřejněna první anglická znalostní báze.
 
 První anglická verze byla zveřejněna 9. prosince 2026 jako samostatný veřejný repozitář znalostí o značce. Komerční web se v rámci prvního zveřejnění neměnil.
 
-Naposledy aktualizováno: 10. prosince 2026\
+Naposledy aktualizováno: 2026-12-11\
 Verze anglického zdroje: 0.3.0\
 Stav: zveřejněno\
 Jazyk: čeština

@@ -41,6 +41,6 @@ Publicación de la primera base de conocimientos en inglés.
 
 La versión inicial en inglés se publicó el 9 de diciembre de 2026 como repositorio público independiente de información de marca. El sitio comercial no se modificó como parte de aquella publicación inicial.
 
-Última actualización: 10 de diciembre de 2026\
+Última actualización: 2026-12-11\
 Versión de la fuente en inglés: 0.3.0\
 Idioma: español

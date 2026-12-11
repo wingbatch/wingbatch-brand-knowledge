@@ -105,6 +105,6 @@ Fransızca sürüm, İngilizce kaynak 0.3.0'ı esas alır. Bu çeviri yayını, 
 
 İlk İngilizce sürüm, 9 Aralık 2026 tarihinde bağımsız, herkese açık bir marka bilgi deposu olarak yayımlandı. Bu ilk yayın kapsamında ticari web sitesi değiştirilmedi.
 
-Son güncelleme: 10 Aralık 2026\
+Son güncelleme: 2026-12-11\
 İngilizce kaynak sürümü: 0.3.0\
 Durum: yayımlandı

@@ -137,7 +137,7 @@ Publisert den første engelske kunnskapsbasen.
 
 Den første engelske utgaven ble publisert 9. desember 2026 som et selvstendig offentlig arkiv for merkevarekunnskap. Det kommersielle nettstedet ble ikke endret som del av den første publiseringen.
 
-Sist oppdatert: 10. desember 2026\
+Sist oppdatert: 2026-12-11\
 Engelsk kildeversjon: 0.3.0\
 Status: publisert\
 Språk: norsk bokmål

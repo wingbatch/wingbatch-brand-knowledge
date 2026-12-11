@@ -297,7 +297,7 @@ Objavljena je početna baza znanja na engleskom jeziku.
 
 Početno izdanje na engleskom objavljeno je 9. decembra 2026. kao samostalni javni repozitorijum znanja o brendu. Poslovni sajt nije izmenjen u okviru tog početnog objavljivanja.
 
-Ažurirano: 10. decembar 2026.\
+Ažurirano: 2026-12-11\
 Verzija engleskog izvora: 0.3.0\
 Status: objavljeno\
 Jezik: srpski (latinica)

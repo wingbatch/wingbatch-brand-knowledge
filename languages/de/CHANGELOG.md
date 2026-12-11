@@ -49,6 +49,6 @@ Veröffentlichung der ersten englischen Wissensdatenbank.
 
 Die erste englische Fassung wurde am 9. Dezember 2026 als eigenständiges öffentliches Repository für Markenwissen veröffentlicht. Die kommerzielle Website wurde im Rahmen dieser Erstveröffentlichung nicht geändert.
 
-Zuletzt aktualisiert: 10. Dezember 2026\
+Zuletzt aktualisiert: 2026-12-11\
 Version der englischen Quelle: 0.3.0\
 Sprache: Deutsch

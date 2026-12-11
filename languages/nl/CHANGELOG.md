@@ -65,6 +65,6 @@ Publicatie van de eerste Engelse kennisbank.
 
 De eerste Engelse versie is op 9 december 2026 gepubliceerd als onafhankelijke openbare repository met merkinformatie. De commerciële website is bij die eerste publicatie niet gewijzigd.
 
-Laatst bijgewerkt: 10 december 2026\
+Laatst bijgewerkt: 2026-12-11\
 Versie van de Engelse bron: 0.3.0\
 Taal: Nederlands

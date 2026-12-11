@@ -193,7 +193,7 @@ Công bố kho kiến thức tiếng Anh đầu tiên.
 
 Bản tiếng Anh đầu tiên được công bố ngày 9 tháng 12 năm 2026 dưới dạng kho kiến thức thương hiệu công khai độc lập. Website thương mại không thay đổi trong lần công bố đầu tiên này.
 
-Cập nhật lần cuối: 10 tháng 12 năm 2026\
+Cập nhật lần cuối: 2026-12-11\
 Phiên bản nguồn tiếng Anh: 0.3.0\
 Trạng thái: đã công bố\
 Ngôn ngữ: tiếng Việt

@@ -113,6 +113,6 @@ Megjelent az első angol tudásbázis.
 
 Az első angol változat 2026. december 9-én jelent meg önálló, nyilvános márkatudás-adattárként. Az első közzététel nem módosította a kereskedelmi weboldalt.
 
-Utolsó frissítés: 2026. december 10.\
+Utolsó frissítés: 2026-12-11\
 Az angol forrás verziója: 0.3.0\
 Állapot: közzétéve

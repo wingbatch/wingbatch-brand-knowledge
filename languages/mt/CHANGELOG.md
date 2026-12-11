@@ -217,7 +217,7 @@ L-edizzjoni bil-Franċiż issegwi l-verżjoni tas-sors bl-Ingliż 0.3.0. Din il-
 
 L-edizzjoni inizjali bl-Ingliż ġiet ippubblikata fid-9 ta’ Diċembru 2026 bħala repożitorju pubbliku indipendenti ta’ għarfien dwar il-marka. Is-sit kummerċjali ma nbidilx bħala parti minn dik il-pubblikazzjoni inizjali.
 
-Aġġornat l-aħħar: 10 ta’ Diċembru 2026\
+Aġġornat l-aħħar: 2026-12-11\
 Verżjoni tas-sors bl-Ingliż: 0.3.0\
 Status: ippubblikat\
 Lingwa: Malti

@@ -201,7 +201,7 @@ Objavljena je začetna angleška zbirka znanja.
 
 Začetna angleška izdaja je bila 9. decembra 2026 objavljena kot samostojen javni repozitorij znanja o blagovni znamki. Poslovna spletna stran se ob tej začetni objavi ni spremenila.
 
-Nazadnje posodobljeno: 10. december 2026\
+Nazadnje posodobljeno: 2026-12-11\
 Različica angleškega vira: 0.3.0\
 Stanje: objavljeno\
 Jezik: slovenščina

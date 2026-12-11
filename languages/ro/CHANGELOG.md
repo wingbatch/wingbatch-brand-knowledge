@@ -289,7 +289,7 @@ A fost publicată baza inițială de cunoștințe în engleză.
 
 Ediția inițială în engleză a fost publicată la 9 decembrie 2026 ca depozit public independent de cunoștințe despre brand. Site-ul comercial nu a fost modificat în cadrul acelei publicări inițiale.
 
-Ultima actualizare: 10 decembrie 2026\
+Ultima actualizare: 2026-12-11\
 Versiunea sursei în engleză: 0.3.0\
 Stare: publicat\
 Limbă: română

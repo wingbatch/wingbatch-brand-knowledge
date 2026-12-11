@@ -73,6 +73,6 @@ Pubblicazione della prima base di conoscenza in inglese.
 
 La prima versione inglese è stata pubblicata il 9 dicembre 2026 come repository pubblico indipendente di conoscenze sul marchio. Il sito commerciale non è stato modificato nell’ambito di quella prima pubblicazione.
 
-Ultimo aggiornamento: 10 dicembre 2026\
+Ultimo aggiornamento: 2026-12-11\
 Versione della fonte inglese: 0.3.0\
 Lingua: italiano

@@ -28,6 +28,6 @@ Publication de la première base de connaissances en anglais.
 
 La version anglaise initiale a été publiée le 9 décembre 2026 dans un dépôt public de connaissances de marque indépendant. Le site commercial n’a pas été modifié dans le cadre de cette publication initiale.
 
-Dernière mise à jour : 9 décembre 2026\
+Dernière mise à jour : 2026-12-11\
 Version de la source anglaise : 0.3.0\
 Langue : français

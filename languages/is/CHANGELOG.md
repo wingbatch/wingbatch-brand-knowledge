@@ -209,7 +209,7 @@ Upphaflegi enski þekkingargrunnurinn er birtur.
 
 Upphaflega enska útgáfan var birt 9. desember 2026 sem sjálfstætt opinbert gagnasafn um vörumerkið. Viðskiptavefnum var ekki breytt við þá upphaflegu útgáfu.
 
-Síðast uppfært: 10. desember 2026\
+Síðast uppfært: 2026-12-11\
 Útgáfa ensks frumtexta: 0.3.0\
 Staða: birt\
 Tungumál: íslenska

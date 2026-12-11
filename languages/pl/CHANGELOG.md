@@ -97,6 +97,6 @@ Opublikowano pierwszą angielską bazę wiedzy.
 
 Pierwszą angielską wersję opublikowano 9 grudnia 2026 jako niezależne publiczne repozytorium wiedzy o marce. Witryna handlowa nie została zmieniona w ramach tej pierwszej publikacji.
 
-Ostatnia aktualizacja: 10 grudnia 2026\
+Ostatnia aktualizacja: 2026-12-11\
 Wersja źródła angielskiego: 0.3.0\
 Status: opublikowano

@@ -185,7 +185,7 @@ Pangkalan pengetahuan bahasa Inggeris pertama diterbitkan.
 
 Edisi Inggeris pertama diterbitkan pada 9 Disember 2026 sebagai repositori awam pengetahuan jenama yang berasingan. Laman komersial tidak diubah dalam penerbitan pertama ini.
 
-Dikemas kini: 10 Disember 2026\
+Dikemas kini: 2026-12-11\
 Versi sumber bahasa Inggeris: 0.3.0\
 Status: diterbitkan\
 Bahasa: Bahasa Melayu (Malaysia)

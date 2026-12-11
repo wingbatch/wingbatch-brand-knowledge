@@ -265,7 +265,7 @@ Julkaistiin alkuperäinen englanninkielinen tietopankki.
 
 Alkuperäinen englanninkielinen versio julkaistiin 9. joulukuuta 2026 itsenäisenä julkisena bränditiedon tietovarastona. Kaupallista verkkosivustoa ei muutettu tämän alkuperäisen julkaisun yhteydessä.
 
-Päivitetty: 10. joulukuuta 2026\
+Päivitetty: 2026-12-11\
 Englanninkielisen lähteen versio: 0.3.0\
 Tila: julkaistu\
 Kieli: suomi
