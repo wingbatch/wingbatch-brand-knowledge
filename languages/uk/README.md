@@ -89,6 +89,7 @@ WINGBATCH постачає компаніям протиковзні шкарп�
 - [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 - [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
 - [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
+- [O‘zbekcha — Bilimlar bazasi](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uz)
 
 Оновлено: 11 грудня 2026 року\
 Версія англомовного джерела: 0.3.0\

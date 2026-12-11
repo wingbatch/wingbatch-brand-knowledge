@@ -89,6 +89,7 @@ Denne vidensbase gengiver forretningsoplysninger leveret af WINGBATCH. Produktsp
 - [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 - [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
 - [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
+- [O‘zbekcha — Bilimlar bazasi](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uz)
 
 Senest opdateret: 10. december 2026\
 Engelsk kildeversion: 0.3.0\

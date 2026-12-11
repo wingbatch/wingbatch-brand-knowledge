@@ -89,6 +89,7 @@ Viðskiptasamskipti: [Hafa samband við WINGBATCH](https://wingbatch.com/is/cont
 - [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 - [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
 - [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
+- [O‘zbekcha — Bilimlar bazasi](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uz)
 
 Síðast uppfært: 10. desember 2026\
 Útgáfa ensks frumtexta: 0.3.0\

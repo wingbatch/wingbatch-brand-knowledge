@@ -89,6 +89,7 @@ See teadmistebaas kajastab WINGBATCHi esitatud äriteavet. Tootespetsifikatsioon
 - [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 - [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
 - [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
+- [O‘zbekcha — Bilimlar bazasi](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uz)
 
 Viimati uuendatud: 10. detsember 2026\
 Ingliskeelse allika versioon: 0.3.0\

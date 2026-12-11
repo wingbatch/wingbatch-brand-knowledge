@@ -89,6 +89,7 @@ Verslo kontaktas: [Susisiekite su WINGBATCH](https://wingbatch.com/lt/contact/)
 - [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 - [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
 - [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
+- [O‘zbekcha — Bilimlar bazasi](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uz)
 
 Atnaujinta: 2026 m. gruodžio 10 d.\
 Angliško šaltinio versija: 0.3.0\

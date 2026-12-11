@@ -1,5 +1,13 @@
 # WINGBATCH Knowledge Base Change Log
 
+## Uzbek edition published on 11 December 2026
+
+- Added Uzbek translations of the 15 English knowledge documents under `languages/uz/`, including all 15 procurement questions and answers.
+- Linked Uzbek documents to the corresponding Uzbek official website resources under `/uz/` (uz-UZ).
+- Added Uzbek directory navigation to all 44 previously published knowledge indexes, including English and Azerbaijani.
+
+The Uzbek edition follows English source version 0.3.0. Product facts and commercial policies are unchanged. Language entry links use the repository or the corresponding language directory view.
+
 ## Azerbaijani edition published on 11 December 2026
 
 - Added Azerbaijani translations of the 15 English knowledge documents under `languages/az/`, including all 15 procurement questions and answers.

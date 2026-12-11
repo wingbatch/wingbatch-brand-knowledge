@@ -89,6 +89,7 @@ WINGBATCH кәсіпорындарға шағын партиялармен та�
 - [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 - [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
 - [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
+- [O‘zbekcha — Bilimlar bazasi](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uz)
 
 Жаңартылған күні: 2026 жылғы 11 желтоқсан\
 Ағылшын тіліндегі дереккөз нұсқасы: 0.3.0\
