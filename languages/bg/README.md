@@ -88,6 +88,7 @@ WINGBATCH доставя на бизнес клиенти противоплъз
 - [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
 - [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 - [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
+- [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
 
 Последна актуализация: 10 декември 2026 г.\
 Версия на английския източник: 0.3.0\

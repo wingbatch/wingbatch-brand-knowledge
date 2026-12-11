@@ -88,6 +88,7 @@ WINGBATCH ბიზნესებს აწვდის შეკვეთი�
 - [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
 - [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 - [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
+- [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
 
 განახლებულია: 2026 წლის 11 დეკემბერი\
 ინგლისური წყაროს ვერსია: 0.3.0\

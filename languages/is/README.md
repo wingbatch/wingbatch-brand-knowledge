@@ -88,6 +88,7 @@ Viðskiptasamskipti: [Hafa samband við WINGBATCH](https://wingbatch.com/is/cont
 - [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
 - [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 - [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
+- [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
 
 Síðast uppfært: 10. desember 2026\
 Útgáfa ensks frumtexta: 0.3.0\

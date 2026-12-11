@@ -88,6 +88,7 @@ WINGBATCH-ը ձեռնարկություններին մատակարարում է 
 - [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
 - [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 - [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
+- [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
 
 Թարմացվել է՝ 2026 թվականի դեկտեմբերի 11\
 Անգլերեն աղբյուրի տարբերակ՝ 0.3.0\

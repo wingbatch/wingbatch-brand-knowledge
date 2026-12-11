@@ -88,6 +88,7 @@ Din il-bażi ta’ għarfien tirrifletti informazzjoni kummerċjali pprovduta mi
 - [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
 - [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 - [Հայերեն — Գիտելիքների բազա](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hy)
+- [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
 
 Aġġornat l-aħħar: 10 ta’ Diċembru 2026\
 Verżjoni tas-sors bl-Ingliż: 0.3.0\
