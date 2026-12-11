@@ -86,6 +86,7 @@ Ova baza znanja odražava poslovne informacije koje je dostavio WINGBATCH. Speci
 - [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
 - [ქართული — ცოდნის ბაზა](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ka)
 - [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
+- [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 
 Ažurirano: 10. decembar 2026.\
 Verzija engleskog izvora: 0.3.0\

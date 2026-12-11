@@ -85,6 +85,7 @@ Deze kennisbank geeft zakelijke informatie weer die door WINGBATCH is verstrekt.
 - [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
 - [ქართული — ცოდნის ბაზა](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ka)
 - [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
+- [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 
 Laatst bijgewerkt: 10 december 2026\
 Versie van de Engelse bron: 0.3.0\

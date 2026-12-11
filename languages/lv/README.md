@@ -86,6 +86,7 @@ Darījumu kontakti: [Sazinieties ar WINGBATCH](https://wingbatch.com/lv/contact/
 - [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
 - [ქართული — ცოდნის ბაზა](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ka)
 - [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
+- [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 
 Atjaunināts: 2026. gada 10. decembrī\
 Angļu avota versija: 0.3.0\

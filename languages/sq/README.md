@@ -86,6 +86,7 @@ Kjo bazë njohurish pasqyron informacionin tregtar të ofruar nga WINGBATCH. Spe
 - [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
 - [ქართული — ცოდნის ბაზა](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ka)
 - [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
+- [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 
 Përditësuar: 11 dhjetor 2026\
 Versioni i burimit në anglisht: 0.3.0\

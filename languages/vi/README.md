@@ -86,6 +86,7 @@ Kho kiến thức phản ánh thông tin kinh doanh do WINGBATCH cung cấp. Th�
 - [Монгол — Мэдлэгийн сан](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/mn)
 - [ქართული — ცოდნის ბაზა](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/ka)
 - [Shqip — Baza e njohurive](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/sq)
+- [Bosanski — Baza znanja](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/bs)
 
 Cập nhật lần cuối: 10 tháng 12 năm 2026\
 Phiên bản nguồn tiếng Anh: 0.3.0\
