@@ -91,6 +91,7 @@ Pangkalan pengetahuan ini mencerminkan maklumat perniagaan yang diberikan oleh W
 - [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
 - [O‘zbekcha — Bilimlar bazasi](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uz)
 - [हिंदी — ब्रांड ज्ञानकोश](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hi)
+- [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 
 Dikemas kini: 10 Disember 2026\
 Versi sumber bahasa Inggeris: 0.3.0\

@@ -91,6 +91,7 @@ Ushbu bilimlar bazasi WINGBATCH taqdim etgan tijorat ma’lumotlarini aks ettira
 - [Azərbaycanca — Bilik bazası](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/az)
 - [O‘zbekcha — Bilimlar bazasi](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/uz)
 - [हिंदी — ब्रांड ज्ञानकोश](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/hi)
+- [Bahasa Indonesia — Basis Pengetahuan](https://github.com/wingbatch/wingbatch-brand-knowledge/tree/main/languages/id)
 
 Yangilangan: 2026-yil 11-dekabr\
 Inglizcha manba versiyasi: 0.3.0\
